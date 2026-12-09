@@ -1,0 +1,53 @@
+{
+  "A": {
+    "n": 15,
+    "T": 1.2666666666666666,
+    "P": 0.06666666666666667,
+    "combined": 1.3333333333333333,
+    "memories": 0,
+    "input_tokens": 180.6,
+    "needs_revision": 11
+  },
+  "B": {
+    "n": 15,
+    "T": 1,
+    "P": 1.6,
+    "combined": 2.6,
+    "memories": 14,
+    "input_tokens": 496.6,
+    "needs_revision": 15
+  },
+  "C": {
+    "n": 15,
+    "T": 1.2,
+    "P": 1.8,
+    "combined": 3,
+    "memories": 2.4,
+    "input_tokens": 233.86666666666667,
+    "needs_revision": 12,
+    "memory_reduction_vs_B": 0.8285714285714285,
+    "input_reduction_vs_B": 0.5290643039334139
+  },
+  "D": {
+    "n": 15,
+    "T": 1.2,
+    "P": 1.8666666666666667,
+    "combined": 3.066666666666667,
+    "memories": 2.4,
+    "input_tokens": 334.6666666666667,
+    "needs_revision": 12,
+    "memory_reduction_vs_B": 0.8285714285714285,
+    "input_reduction_vs_B": 0.3260840381259229
+  },
+  "E": {
+    "n": 15,
+    "T": 1.1333333333333333,
+    "P": 2,
+    "combined": 3.1333333333333333,
+    "memories": 2.4,
+    "input_tokens": 233.66666666666666,
+    "needs_revision": 13,
+    "memory_reduction_vs_B": 0.8285714285714285,
+    "input_reduction_vs_B": 0.5294670425560478
+  }
+}

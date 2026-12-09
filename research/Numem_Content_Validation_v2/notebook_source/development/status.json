@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "ff9b9244522ad88940e40de6c7c14cbef6c5f6453198eee0a48dc77bed159786",
+  "target_runs": 5,
+  "saved_attempts": 5,
+  "completed": 5,
+  "new_api_attempts_this_execution": 5,
+  "scoring": "pending AI review; no fabricated scores",
+  "fatal": null,
+  "partition": "DEVELOPMENT_VALIDATION_NOT_O3",
+  "original_O3_runs": 82
+}

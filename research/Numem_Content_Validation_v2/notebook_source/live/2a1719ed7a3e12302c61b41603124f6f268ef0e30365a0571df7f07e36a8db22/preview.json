@@ -1,0 +1,159 @@
+{
+  "run_id": "NEXT-004-E-R01",
+  "case_id": "NEXT-004",
+  "persona_id": "P003",
+  "condition": "E",
+  "repetition": 1,
+  "as_of": "2026-11-05",
+  "selector_version": "taxonomy-rule-v1",
+  "run_status": "payload_only",
+  "settings": {
+    "model": "openai/gpt-oss-20b",
+    "max_output_tokens": 2500
+  },
+  "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+  "agent_input": {
+    "task_prompt": "Create one Japanese study session with a timed agenda, two text-only practice questions and a complete answer key. Do not claim to attach audio or links.",
+    "fixed_facts": {
+      "language": "Japanese",
+      "format": "text only"
+    },
+    "personal_context": [
+      {
+        "memory_id": "M208",
+        "text": "Is at an intermediate level in Japanese."
+      },
+      {
+        "memory_id": "M209",
+        "text": "Prefers 30-minute structured study blocks."
+      }
+    ]
+  },
+  "selected_memory_ids": [
+    "M208",
+    "M209"
+  ],
+  "disclosed_memory_ids": [
+    "M208",
+    "M209"
+  ],
+  "disclosure_log": [
+    {
+      "memory_id": "M201",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M202",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M203",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M204",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M205",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M206",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M207",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M208",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Is at an intermediate level in Japanese."
+    },
+    {
+      "memory_id": "M209",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Prefers 30-minute structured study blocks."
+    },
+    {
+      "memory_id": "M210",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M211",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M212",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M213",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M214",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    }
+  ],
+  "model_response": null,
+  "model_response_id": null,
+  "model_reported_id": null,
+  "usage": null,
+  "elapsed_seconds": null,
+  "error": null,
+  "model_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"format\": \"text only\", \"language\": \"Japanese\"}, \"personal_context\": [{\"memory_id\": \"M208\", \"text\": \"Is at an intermediate level in Japanese.\"}, {\"memory_id\": \"M209\", \"text\": \"Prefers 30-minute structured study blocks.\"}], \"task_prompt\": \"Create one Japanese study session with a timed agenda, two text-only practice questions and a complete answer key. Do not claim to attach audio or links.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "request_sha256": "2a1719ed7a3e12302c61b41603124f6f268ef0e30365a0571df7f07e36a8db22",
+  "experiment_partition": "NEW_TASK_PREVIEWS_NOT_O3",
+  "quality_score": null
+}

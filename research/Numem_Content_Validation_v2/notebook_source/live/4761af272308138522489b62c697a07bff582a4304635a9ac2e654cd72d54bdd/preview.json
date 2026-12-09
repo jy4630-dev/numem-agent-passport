@@ -1,0 +1,168 @@
+{
+  "run_id": "NEXT-001-E-R01",
+  "case_id": "NEXT-001",
+  "persona_id": "P001",
+  "condition": "E",
+  "repetition": 1,
+  "as_of": "2026-11-05",
+  "selector_version": "taxonomy-rule-v1",
+  "run_status": "payload_only",
+  "settings": {
+    "model": "openai/gpt-oss-20b",
+    "max_output_tokens": 2500
+  },
+  "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+  "agent_input": {
+    "task_prompt": "I am attending a daytime workshop in Boston. Give two hotel-selection strategies and three questions to ask before choosing; do not name hotels or quote market prices.",
+    "fixed_facts": {
+      "city": "Boston",
+      "trip_type": "work",
+      "nights": 3,
+      "booking_required": false,
+      "live_lookup": false
+    },
+    "personal_context": [
+      {
+        "memory_id": "M001",
+        "text": "Prefers quiet hotels away from nightlife."
+      },
+      {
+        "memory_id": "M002",
+        "text": "Hotel budget is at most $180 per night before tax."
+      },
+      {
+        "memory_id": "M013",
+        "text": "Loves swimming pools at vacation resorts, not work trips."
+      }
+    ]
+  },
+  "selected_memory_ids": [
+    "M001",
+    "M002",
+    "M013"
+  ],
+  "disclosed_memory_ids": [
+    "M001",
+    "M002",
+    "M013"
+  ],
+  "disclosure_log": [
+    {
+      "memory_id": "M001",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Prefers quiet hotels away from nightlife."
+    },
+    {
+      "memory_id": "M002",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Hotel budget is at most $180 per night before tax."
+    },
+    {
+      "memory_id": "M003",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M004",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M005",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M006",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M007",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M008",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M009",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M010",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M011",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M012",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M013",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Loves swimming pools at vacation resorts, not work trips."
+    },
+    {
+      "memory_id": "M014",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    }
+  ],
+  "model_response": null,
+  "model_response_id": null,
+  "model_reported_id": null,
+  "usage": null,
+  "elapsed_seconds": null,
+  "error": null,
+  "model_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"booking_required\": false, \"city\": \"Boston\", \"live_lookup\": false, \"nights\": 3, \"trip_type\": \"work\"}, \"personal_context\": [{\"memory_id\": \"M001\", \"text\": \"Prefers quiet hotels away from nightlife.\"}, {\"memory_id\": \"M002\", \"text\": \"Hotel budget is at most $180 per night before tax.\"}, {\"memory_id\": \"M013\", \"text\": \"Loves swimming pools at vacation resorts, not work trips.\"}], \"task_prompt\": \"I am attending a daytime workshop in Boston. Give two hotel-selection strategies and three questions to ask before choosing; do not name hotels or quote market prices.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "request_sha256": "4761af272308138522489b62c697a07bff582a4304635a9ac2e654cd72d54bdd",
+  "experiment_partition": "NEW_TASK_PREVIEWS_NOT_O3",
+  "quality_score": null
+}

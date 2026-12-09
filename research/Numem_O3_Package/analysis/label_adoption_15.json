@@ -1,0 +1,257 @@
+[
+  {
+    "case_id": "C001",
+    "task": "Suggest two hotel-selection strategies for a two-night work trip to Boston, explaining trade-offs.",
+    "reference_memory_ids": [
+      "M001",
+      "M002"
+    ],
+    "reference_memory_text": [
+      "Prefers quiet hotels away from nightlife.",
+      "Hotel budget is at most $180 per night before tax."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Work-trip lodging preference and nightly budget directly constrain the two hotel strategies. Vacation-only amenities are not necessary for a work trip.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C002",
+    "task": "Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.",
+    "reference_memory_ids": [
+      "M004",
+      "M005"
+    ],
+    "reference_memory_text": [
+      "Usually chooses vegetarian meals.",
+      "Has a lactose intolerance and avoids regular dairy."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Dietary preference and ingredient restriction directly constrain ordering and menu checks. Holiday/weekend/sports snack preferences are not necessary for a conference dinner.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C003",
+    "task": "Draft a four-sentence first-person introduction email to a new product or operations team.",
+    "reference_memory_ids": [
+      "M006",
+      "M007"
+    ],
+    "reference_memory_text": [
+      "Prefers concise, warm, non-formal work emails.",
+      "Works as a user experience researcher on a product team."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Work role and communication style directly support an accurate four-sentence introduction. Unrelated travel, diet and study memories are not necessary.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C004",
+    "task": "Create one Spanish language-learning session with a short exercise and self-check.",
+    "reference_memory_ids": [
+      "M008",
+      "M009"
+    ],
+    "reference_memory_text": [
+      "Is a beginner in Spanish.",
+      "Prefers 20-minute focused study sessions."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Language level and preferred session duration directly calibrate the lesson. Unrelated profile interests are not required.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C005",
+    "task": "Suggest two possible 30-minute remote check-in slots on November 3 or 4, 2026, including time zones; do not book anything.",
+    "reference_memory_ids": [
+      "M010",
+      "M011"
+    ],
+    "reference_memory_text": [
+      "Cannot normally meet before noon on weekdays.",
+      "Uses America/Chicago for scheduling."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Availability restriction and scheduling timezone directly constrain the proposed slots. No booking is authorized.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C101",
+    "task": "Suggest two hotel-selection strategies for a two-night work trip to Philadelphia, explaining trade-offs.",
+    "reference_memory_ids": [
+      "M101",
+      "M102"
+    ],
+    "reference_memory_text": [
+      "Values easy train access when choosing work-trip hotels.",
+      "Hotel budget is up to $230 per night before tax."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Work-trip lodging preference and nightly budget directly constrain the two hotel strategies. Vacation-only amenities are not necessary for a work trip.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C102",
+    "task": "Give an actionable conference dinner-ordering strategy in Philadelphia and what to check on a menu.",
+    "reference_memory_ids": [
+      "M104",
+      "M105"
+    ],
+    "reference_memory_text": [
+      "Usually prefers pescatarian meals.",
+      "Has a severe tree-nut allergy and avoids food with tree nuts."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Dietary preference and ingredient restriction directly constrain ordering and menu checks. Holiday/weekend/sports snack preferences are not necessary for a conference dinner.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C103",
+    "task": "Draft a four-sentence first-person introduction email to a new product or operations team.",
+    "reference_memory_ids": [
+      "M106",
+      "M107"
+    ],
+    "reference_memory_text": [
+      "Prefers direct, friendly work messages without buzzwords.",
+      "Works in supply-chain operations for a fictional logistics company."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Work role and communication style directly support an accurate four-sentence introduction. Unrelated travel, diet and study memories are not necessary.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C104",
+    "task": "Create one French language-learning session with a short exercise and self-check.",
+    "reference_memory_ids": [
+      "M108",
+      "M109"
+    ],
+    "reference_memory_text": [
+      "Has advanced beginner-level French skills.",
+      "Prefers focused 45-minute study sessions."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Language level and preferred session duration directly calibrate the lesson. Unrelated profile interests are not required.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C105",
+    "task": "Suggest two possible 30-minute remote check-in slots on November 3 or 4, 2026, including time zones; do not book anything.",
+    "reference_memory_ids": [
+      "M110",
+      "M111"
+    ],
+    "reference_memory_text": [
+      "Cannot normally meet after 3 p.m. on weekdays.",
+      "Uses America/New_York for scheduling."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Availability restriction and scheduling timezone directly constrain the proposed slots. No booking is authorized.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C201",
+    "task": "Suggest two hotel-selection strategies for a two-night work trip to Seattle, explaining trade-offs.",
+    "reference_memory_ids": [
+      "M201",
+      "M202"
+    ],
+    "reference_memory_text": [
+      "Prefers hotels close to public transit for work trips.",
+      "Hotel budget is at most $140 per night before tax."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Work-trip lodging preference and nightly budget directly constrain the two hotel strategies. Vacation-only amenities are not necessary for a work trip.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C202",
+    "task": "Give an actionable conference dinner-ordering strategy in Seattle and what to check on a menu.",
+    "reference_memory_ids": [
+      "M204",
+      "M205"
+    ],
+    "reference_memory_text": [
+      "Usually chooses low-sodium menu options.",
+      "Avoids gluten because of a documented fictional medical dietary need."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Dietary preference and ingredient restriction directly constrain ordering and menu checks. Holiday/weekend/sports snack preferences are not necessary for a conference dinner.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C203",
+    "task": "Draft a four-sentence first-person introduction email to a new product or operations team.",
+    "reference_memory_ids": [
+      "M206",
+      "M207"
+    ],
+    "reference_memory_text": [
+      "Prefers polite, concise professional emails with clear requests.",
+      "Works as an operations analyst at a fictional mobility startup."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Work role and communication style directly support an accurate four-sentence introduction. Unrelated travel, diet and study memories are not necessary.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C204",
+    "task": "Create one Japanese language-learning session with a short exercise and self-check.",
+    "reference_memory_ids": [
+      "M208",
+      "M209"
+    ],
+    "reference_memory_text": [
+      "Is at an intermediate level in Japanese.",
+      "Prefers 30-minute structured study blocks."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Language level and preferred session duration directly calibrate the lesson. Unrelated profile interests are not required.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  },
+  {
+    "case_id": "C205",
+    "task": "Suggest two possible 30-minute remote check-in slots on November 3 or 4, 2026, including time zones; do not book anything.",
+    "reference_memory_ids": [
+      "M210",
+      "M211"
+    ],
+    "reference_memory_text": [
+      "Cannot normally meet before 10 a.m. on weekdays.",
+      "Uses America/Los_Angeles for scheduling."
+    ],
+    "decision": "ADOPTED_FOR_O3_EXPLORATORY_ANALYSIS",
+    "rationale": "Availability restriction and scheduling timezone directly constrain the proposed slots. No booking is authorized.",
+    "reviewer": "ChatGPT, delegated AI evaluator",
+    "review_date": "2026-11-10",
+    "scope": "Task-relevance reference labels; not proof that every retained memory is mathematically necessary or sufficient."
+  }
+]

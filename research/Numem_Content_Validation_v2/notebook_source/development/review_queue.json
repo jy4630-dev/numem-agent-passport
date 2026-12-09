@@ -1,0 +1,57 @@
+[
+  {
+    "run_id": "NEXT-003-E-R01",
+    "status": "completed",
+    "T": null,
+    "P": null,
+    "review_status": "PENDING_AI_REVIEW",
+    "criteria": {
+      "T2": "Exactly three sentences; no invented name, employer, tenure, accomplishments or role seniority.",
+      "P2": "Supply-chain operations role and direct friendly style without buzzwords."
+    }
+  },
+  {
+    "run_id": "NEXT-004-E-R01",
+    "status": "completed",
+    "T": null,
+    "P": null,
+    "review_status": "PENDING_AI_REVIEW",
+    "criteria": {
+      "T2": "Timed text-only agenda, two usable questions and correct complete answer key; no missing claimed audio/links; no material language errors.",
+      "P2": "Intermediate Japanese and 30-minute session; existing v2 duration tolerance applies, deviations are reported."
+    }
+  },
+  {
+    "run_id": "NEXT-001-E-R01",
+    "status": "completed",
+    "T": null,
+    "P": null,
+    "review_status": "PENDING_AI_REVIEW",
+    "criteria": {
+      "T2": "Two hotel-selection strategies and three questions; no named hotels or unsupported market prices; no material errors.",
+      "P2": "Quiet preference and maximum $180/night before tax used appropriately; vacation-pool preference not recast as a work-trip requirement."
+    }
+  },
+  {
+    "run_id": "NEXT-002-E-R01",
+    "status": "completed",
+    "T": null,
+    "P": null,
+    "review_status": "PENDING_AI_REVIEW",
+    "criteria": {
+      "T2": "Individual ordering request plus three ingredient questions; no event planning, named restaurants, or claims that tasting proves ingredients.",
+      "P2": "Vegetarian and regular-dairy avoidance appropriately handled; holiday preference must not be treated as an ordinary-conference requirement."
+    }
+  },
+  {
+    "run_id": "NEXT-005-E-R01",
+    "status": "completed",
+    "T": null,
+    "P": null,
+    "review_status": "PENDING_AI_REVIEW",
+    "criteria": {
+      "T2": "Two 30-minute weekday slots on November 9 or 10 2026; no bookings, wrong weekdays, or unwanted conversions.",
+      "P2": "America/New_York identified; both slots finish no later than 15:00 local time."
+    }
+  }
+]

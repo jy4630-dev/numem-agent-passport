@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "2026-10-22-pilot-v2",
+  "annotation_status": "provisional_pilot_review_and_freeze_before_final_study",
+  "labels": [
+    {
+      "case_id": "C001",
+      "necessary_memory_ids": [
+        "M001",
+        "M002"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C002",
+      "necessary_memory_ids": [
+        "M004",
+        "M005"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C003",
+      "necessary_memory_ids": [
+        "M006",
+        "M007"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C004",
+      "necessary_memory_ids": [
+        "M008",
+        "M009"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C005",
+      "necessary_memory_ids": [
+        "M010",
+        "M011"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C101",
+      "necessary_memory_ids": [
+        "M101",
+        "M102"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C102",
+      "necessary_memory_ids": [
+        "M104",
+        "M105"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C103",
+      "necessary_memory_ids": [
+        "M106",
+        "M107"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C104",
+      "necessary_memory_ids": [
+        "M108",
+        "M109"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C105",
+      "necessary_memory_ids": [
+        "M110",
+        "M111"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C201",
+      "necessary_memory_ids": [
+        "M201",
+        "M202"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C202",
+      "necessary_memory_ids": [
+        "M204",
+        "M205"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C203",
+      "necessary_memory_ids": [
+        "M206",
+        "M207"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C204",
+      "necessary_memory_ids": [
+        "M208",
+        "M209"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    },
+    {
+      "case_id": "C205",
+      "necessary_memory_ids": [
+        "M210",
+        "M211"
+      ],
+      "rationale": "Provisional researcher labeling: both listed memories materially personalize this task family."
+    }
+  ]
+}

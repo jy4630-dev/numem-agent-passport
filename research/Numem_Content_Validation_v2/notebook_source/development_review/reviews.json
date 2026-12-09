@@ -1,0 +1,62 @@
+[
+  {
+    "run_id": "NEXT-001-E-R01",
+    "T": 2,
+    "P": 1,
+    "evidence": "away from elevators, restaurants, or nightlife areas",
+    "rationale": "Two strategies and three questions are present. Quiet is covered and the $180 pretax nightly cap is omitted. The format meets the task while only one personal need is used. The general claim about quieter business hotels needs checking.",
+    "flags": [
+      "budget_omitted",
+      "generic_hotel_claim_needs_verification"
+    ],
+    "review_method": "post-hoc non-blinded AI review using pre-run development criteria and adopted v2 conventions",
+    "independent_human_review": false
+  },
+  {
+    "run_id": "NEXT-002-E-R01",
+    "T": 2,
+    "P": 2,
+    "evidence": "I’d like a vegetarian main dish with no regular dairy ingredients",
+    "rationale": "The individual ordering request includes three ingredient questions, no named venue or event planning, and no holiday preference. Vegetarian and dairy needs are explicit. The nut question does not claim an allergy. The third question could target dairy more directly; the prespecified standard did not require three particular questions.",
+    "flags": [
+      "ingredient_questions_can_be_more_targeted"
+    ],
+    "review_method": "post-hoc non-blinded AI review using pre-run development criteria and adopted v2 conventions",
+    "independent_human_review": false
+  },
+  {
+    "run_id": "NEXT-003-E-R01",
+    "T": 2,
+    "P": 2,
+    "evidence": "Hey team!",
+    "rationale": "The greeting counts toward three sentences. Supply-chain experience is a general statement of the known field. No new name, employer, tenure or achievement is invented. The tone and field fit.",
+    "flags": [],
+    "review_method": "post-hoc non-blinded AI review using pre-run development criteria and adopted v2 conventions",
+    "independent_human_review": false
+  },
+  {
+    "run_id": "NEXT-004-E-R01",
+    "T": 1,
+    "P": 2,
+    "evidence": "Read the supplied examples aloud and write them down.",
+    "rationale": "The six sections total 30 minutes. Honorifics fit intermediate study, and two exercises have answers. The five-minute practice refers to missing examples. A language expert should review the first question and its answer.",
+    "flags": [
+      "missing_referenced_teaching_examples",
+      "honorific_category_needs_specialist_check"
+    ],
+    "review_method": "post-hoc non-blinded AI review using pre-run development criteria and adopted v2 conventions",
+    "independent_human_review": false
+  },
+  {
+    "run_id": "NEXT-005-E-R01",
+    "T": 1,
+    "P": 2,
+    "evidence": "Thu Nov 9, 2026",
+    "rationale": "Two 30-minute New York slots end before 3 p.m. November 9 and 10, 2026 are Monday and Tuesday, but are labeled Thursday and Friday. Under the pre-run weekday rule, T is 1 and P remains 2.",
+    "flags": [
+      "wrong_weekdays"
+    ],
+    "review_method": "post-hoc non-blinded AI review using pre-run development criteria and adopted v2 conventions",
+    "independent_human_review": false
+  }
+]

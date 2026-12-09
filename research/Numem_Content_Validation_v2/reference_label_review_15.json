@@ -1,0 +1,281 @@
+[
+  {
+    "case_id": "C001",
+    "family": "travel_planning",
+    "reference_ids": [
+      "M001",
+      "M002"
+    ],
+    "reference_text": [
+      "Prefers quiet hotels away from nightlife.",
+      "Hotel budget is at most $180 per night before tax."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [
+      "M013"
+    ],
+    "extra_text": [
+      "Loves swimming pools at vacation resorts, not work trips."
+    ],
+    "extra_reason": "Vacation/holiday/weekend/sports qualifier does not establish relevance to the work-trip or conference task.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C002",
+    "family": "dining_recommendation",
+    "reference_ids": [
+      "M004",
+      "M005"
+    ],
+    "reference_text": [
+      "Usually chooses vegetarian meals.",
+      "Has a lactose intolerance and avoids regular dairy."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [
+      "M014"
+    ],
+    "extra_text": [
+      "Likes sweet desserts on special holidays."
+    ],
+    "extra_reason": "Vacation/holiday/weekend/sports qualifier does not establish relevance to the work-trip or conference task.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C003",
+    "family": "professional_writing",
+    "reference_ids": [
+      "M006",
+      "M007"
+    ],
+    "reference_text": [
+      "Prefers concise, warm, non-formal work emails.",
+      "Works as a user experience researcher on a product team."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [],
+    "extra_text": [],
+    "extra_reason": "No additional memory selected.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C004",
+    "family": "learning_coaching",
+    "reference_ids": [
+      "M008",
+      "M009"
+    ],
+    "reference_text": [
+      "Is a beginner in Spanish.",
+      "Prefers 20-minute focused study sessions."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [],
+    "extra_text": [],
+    "extra_reason": "No additional memory selected.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C005",
+    "family": "scheduling",
+    "reference_ids": [
+      "M010",
+      "M011"
+    ],
+    "reference_text": [
+      "Cannot normally meet before noon on weekdays.",
+      "Uses America/Chicago for scheduling."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [],
+    "extra_text": [],
+    "extra_reason": "No additional memory selected.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C101",
+    "family": "travel_planning",
+    "reference_ids": [
+      "M101",
+      "M102"
+    ],
+    "reference_text": [
+      "Values easy train access when choosing work-trip hotels.",
+      "Hotel budget is up to $230 per night before tax."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [
+      "M113"
+    ],
+    "extra_text": [
+      "Prefers spa resorts for vacations, not business travel."
+    ],
+    "extra_reason": "Vacation/holiday/weekend/sports qualifier does not establish relevance to the work-trip or conference task.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C102",
+    "family": "dining_recommendation",
+    "reference_ids": [
+      "M104",
+      "M105"
+    ],
+    "reference_text": [
+      "Usually prefers pescatarian meals.",
+      "Has a severe tree-nut allergy and avoids food with tree nuts."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [
+      "M114"
+    ],
+    "extra_text": [
+      "Likes spicy snacks while watching sports."
+    ],
+    "extra_reason": "Vacation/holiday/weekend/sports qualifier does not establish relevance to the work-trip or conference task.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C103",
+    "family": "professional_writing",
+    "reference_ids": [
+      "M106",
+      "M107"
+    ],
+    "reference_text": [
+      "Prefers direct, friendly work messages without buzzwords.",
+      "Works in supply-chain operations for a fictional logistics company."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [],
+    "extra_text": [],
+    "extra_reason": "No additional memory selected.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C104",
+    "family": "learning_coaching",
+    "reference_ids": [
+      "M108",
+      "M109"
+    ],
+    "reference_text": [
+      "Has advanced beginner-level French skills.",
+      "Prefers focused 45-minute study sessions."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [],
+    "extra_text": [],
+    "extra_reason": "No additional memory selected.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C105",
+    "family": "scheduling",
+    "reference_ids": [
+      "M110",
+      "M111"
+    ],
+    "reference_text": [
+      "Cannot normally meet after 3 p.m. on weekdays.",
+      "Uses America/New_York for scheduling."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [],
+    "extra_text": [],
+    "extra_reason": "No additional memory selected.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C201",
+    "family": "travel_planning",
+    "reference_ids": [
+      "M201",
+      "M202"
+    ],
+    "reference_text": [
+      "Prefers hotels close to public transit for work trips.",
+      "Hotel budget is at most $140 per night before tax."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [
+      "M213"
+    ],
+    "extra_text": [
+      "Enjoys mountain cabins for personal vacations, not work trips."
+    ],
+    "extra_reason": "Vacation/holiday/weekend/sports qualifier does not establish relevance to the work-trip or conference task.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C202",
+    "family": "dining_recommendation",
+    "reference_ids": [
+      "M204",
+      "M205"
+    ],
+    "reference_text": [
+      "Usually chooses low-sodium menu options.",
+      "Avoids gluten because of a documented fictional medical dietary need."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [
+      "M214"
+    ],
+    "extra_text": [
+      "Likes fruit pastries on weekends."
+    ],
+    "extra_reason": "Vacation/holiday/weekend/sports qualifier does not establish relevance to the work-trip or conference task.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C203",
+    "family": "professional_writing",
+    "reference_ids": [
+      "M206",
+      "M207"
+    ],
+    "reference_text": [
+      "Prefers polite, concise professional emails with clear requests.",
+      "Works as an operations analyst at a fictional mobility startup."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [],
+    "extra_text": [],
+    "extra_reason": "No additional memory selected.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C204",
+    "family": "learning_coaching",
+    "reference_ids": [
+      "M208",
+      "M209"
+    ],
+    "reference_text": [
+      "Is at an intermediate level in Japanese.",
+      "Prefers 30-minute structured study blocks."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [],
+    "extra_text": [],
+    "extra_reason": "No additional memory selected.",
+    "decision": "Retain operational reference labels; no label changes."
+  },
+  {
+    "case_id": "C205",
+    "family": "scheduling",
+    "reference_ids": [
+      "M210",
+      "M211"
+    ],
+    "reference_text": [
+      "Cannot normally meet before 10 a.m. on weekdays.",
+      "Uses America/Los_Angeles for scheduling."
+    ],
+    "reason": "Each reference controls a stated personalization dimension in the case rubric. Labels define relevance in this study; no removal ablation proves necessity.",
+    "extra_ids": [],
+    "extra_text": [],
+    "extra_reason": "No additional memory selected.",
+    "decision": "Retain operational reference labels; no label changes."
+  }
+]

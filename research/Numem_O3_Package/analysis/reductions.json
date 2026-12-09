@@ -1,0 +1,14 @@
+{
+  "C": {
+    "memory_reduction_vs_B": 0.8285714285714285,
+    "input_reduction_vs_B": 0.5290643039334139
+  },
+  "D": {
+    "memory_reduction_vs_B": 0.8285714285714285,
+    "input_reduction_vs_B": 0.3260840381259229
+  },
+  "E": {
+    "memory_reduction_vs_B": 0.8285714285714285,
+    "input_reduction_vs_B": 0.5294670425560478
+  }
+}

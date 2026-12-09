@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-10",
+  "authorization": "User delegated evaluation and adjudication to the AI assistant.",
+  "reviewer": "ChatGPT, delegated AI evaluator",
+  "decision": "Adopt existing v2 ratings for all 75 records and reference labels for all 15 cases; no score changes.",
+  "completed": "All scoring rationales and task-label mappings reviewed; numerical audit completed; all 12 T=2 answers and three critical examples inspected in full.",
+  "not_claimed": [
+    "Independent human validation",
+    "A new blinded or independent 75-answer rescore",
+    "Sponsor/instructor signoff",
+    "New API runs"
+  ],
+  "historical_files": "Preserved byte-for-byte. Old pending-human labels are historical; the current delegated decision is recorded separately.",
+  "future_validation": "Independent ratings would strengthen external validity but are not a user action required to deliver this package."
+}

@@ -1,0 +1,11 @@
+{
+  "version": "constraint-audit-v1",
+  "run_id": "NEW-20261105T234858650832-E-R01",
+  "status": "UNCHECKED",
+  "checks": [],
+  "quality_pass": null,
+  "note": "Not a semantic correctness or safety verdict; original answer is unchanged.",
+  "response_sha256": "2931253ac9faaba488edeb393b6754bf81a87f15ade8b9e7113f178607dcf8f2",
+  "request_sha256": "61e9ab2df67e22548a01e4698ab3db0b703b8bf104640894e3842b2d979438f3",
+  "audit_created_at_utc": "2026-11-06T00:11:53.093043+00:00"
+}

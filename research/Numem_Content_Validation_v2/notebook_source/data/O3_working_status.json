@@ -1,0 +1,30 @@
+{
+  "working_analysis_version": "v2 AI review adopted by user instruction on 2026-11-05",
+  "review_method": "post-hoc non-blinded AI review; not independent human review",
+  "main_runs_completed": 75,
+  "fault_runs_completed_including_control": 7,
+  "O3_collection": "COMPLETE_FOR_CURRENT_PILOT_DESIGN",
+  "O3_analysis": "COMPLETE_FOR_CURRENT_WORKING_VERSION",
+  "gold_labels": "original provisional labels retained as working reference; not independently validated",
+  "human_review": "NOT_PERFORMED_AND_NOT_A_BLOCKER_FOR_CONTINUATION",
+  "formal_course_acceptance": "NOT_DETERMINED_BY_THIS_SCRIPT",
+  "next_work": "O4 integration and reproducible demonstration; exact formal requirements must follow project plan",
+  "new_api_calls": 0,
+  "same_request_C_E_cases": [
+    "C001",
+    "C003",
+    "C004",
+    "C005",
+    "C101",
+    "C103",
+    "C104",
+    "C105",
+    "C201",
+    "C203",
+    "C204",
+    "C205"
+  ],
+  "unique_fault_requests": 5,
+  "analysis_generated_at_utc": "2026-11-06T00:18:18.419289+00:00",
+  "embedded_evidence_sha256": "ae88eb4be73e1b25fce64d38927ba55790dfee02e52f157b62ed74e2f91fe867"
+}

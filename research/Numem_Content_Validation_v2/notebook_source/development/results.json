@@ -1,0 +1,1339 @@
+[
+  {
+    "run_id": "NEXT-003-E-R01",
+    "case_id": "NEXT-003",
+    "persona_id": "P002",
+    "condition": "E",
+    "repetition": 1,
+    "as_of": "2026-11-05",
+    "selector_version": "taxonomy-rule-v1",
+    "run_status": "completed",
+    "settings": {
+      "model": "openai/gpt-oss-20b",
+      "max_output_tokens": 2500
+    },
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "agent_input": {
+      "task_prompt": "Draft a three-sentence introduction to a new internal project team. Do not invent a name, employer, tenure or accomplishments.",
+      "fixed_facts": {
+        "audience": "new_internal_project_team",
+        "length": "three sentences"
+      },
+      "personal_context": [
+        {
+          "memory_id": "M106",
+          "text": "Prefers direct, friendly work messages without buzzwords."
+        },
+        {
+          "memory_id": "M107",
+          "text": "Works in supply-chain operations for a fictional logistics company."
+        }
+      ]
+    },
+    "selected_memory_ids": [
+      "M106",
+      "M107"
+    ],
+    "disclosed_memory_ids": [
+      "M106",
+      "M107"
+    ],
+    "disclosure_log": [
+      {
+        "memory_id": "M101",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M102",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M103",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M104",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M105",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M106",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Prefers direct, friendly work messages without buzzwords."
+      },
+      {
+        "memory_id": "M107",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Works in supply-chain operations for a fictional logistics company."
+      },
+      {
+        "memory_id": "M108",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M109",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M110",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M111",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M112",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M113",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M114",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      }
+    ],
+    "model_response": "Hey team! I’m excited to join you and bring my supply‑chain experience to our new project. Let’s collaborate closely and make the next phase a success.",
+    "model_response_id": "resp_01m6q2d252eems52595eha09gt",
+    "model_reported_id": "openai/gpt-oss-20b",
+    "usage": {
+      "input_tokens": 228,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 68,
+      "output_tokens_details": {
+        "reasoning_tokens": 26
+      },
+      "total_tokens": 296
+    },
+    "elapsed_seconds": 0.5,
+    "error": null,
+    "model_request": {
+      "model": "openai/gpt-oss-20b",
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "input": "{\"fixed_facts\": {\"audience\": \"new_internal_project_team\", \"length\": \"three sentences\"}, \"personal_context\": [{\"memory_id\": \"M106\", \"text\": \"Prefers direct, friendly work messages without buzzwords.\"}, {\"memory_id\": \"M107\", \"text\": \"Works in supply-chain operations for a fictional logistics company.\"}], \"task_prompt\": \"Draft a three-sentence introduction to a new internal project team. Do not invent a name, employer, tenure or accomplishments.\"}",
+      "max_output_tokens": 2500,
+      "reasoning": {
+        "effort": "low"
+      },
+      "store": false
+    },
+    "request_sha256": "20135bf1a43b7a3a203b8af156e8547158fe765958e12a8455f65e30f90d6146",
+    "experiment_partition": "NEW_TASK_LIVE_NOT_O3",
+    "quality_score": null,
+    "module_version": "new-task-live-v1",
+    "executed_at_utc": "2026-11-05T23:58:42.875570+00:00",
+    "new_api_calls": 1,
+    "api_status": "completed",
+    "raw_response": {
+      "id": "resp_01m6q2d252eems52595eha09gt",
+      "created_at": 1793923123.0,
+      "error": null,
+      "incomplete_details": null,
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "metadata": {},
+      "model": "openai/gpt-oss-20b",
+      "object": "response",
+      "output": [
+        {
+          "id": "resp_01m6q2d252eenb2kh4j5pm05x4",
+          "summary": [],
+          "type": "reasoning",
+          "content": [
+            {
+              "text": "We need 3 sentences, direct friendly, no buzzwords. Use context: supply-chain ops, no invented name etc.",
+              "type": "reasoning_text"
+            }
+          ],
+          "encrypted_content": null,
+          "status": "completed"
+        },
+        {
+          "id": "msg_01m6q2d252eentnndgpj42qy8d",
+          "content": [
+            {
+              "annotations": [],
+              "text": "Hey team! I’m excited to join you and bring my supply‑chain experience to our new project. Let’s collaborate closely and make the next phase a success.",
+              "type": "output_text",
+              "logprobs": null
+            }
+          ],
+          "role": "assistant",
+          "status": "completed",
+          "type": "message",
+          "phase": null
+        }
+      ],
+      "parallel_tool_calls": true,
+      "temperature": 1.0,
+      "tool_choice": "auto",
+      "tools": [],
+      "top_p": 1.0,
+      "background": false,
+      "completed_at": null,
+      "conversation": null,
+      "max_output_tokens": 2500,
+      "max_tool_calls": null,
+      "moderation": null,
+      "previous_response_id": null,
+      "prompt": null,
+      "prompt_cache_key": null,
+      "prompt_cache_options": null,
+      "prompt_cache_retention": null,
+      "reasoning": {
+        "context": null,
+        "effort": "low",
+        "generate_summary": null,
+        "mode": null,
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": null
+      },
+      "top_logprobs": null,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 228,
+        "input_tokens_details": {
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "output_tokens": 68,
+        "output_tokens_details": {
+          "reasoning_tokens": 26
+        },
+        "total_tokens": 296
+      },
+      "user": null,
+      "groq": null,
+      "store": false
+    }
+  },
+  {
+    "run_id": "NEXT-004-E-R01",
+    "case_id": "NEXT-004",
+    "persona_id": "P003",
+    "condition": "E",
+    "repetition": 1,
+    "as_of": "2026-11-05",
+    "selector_version": "taxonomy-rule-v1",
+    "run_status": "completed",
+    "settings": {
+      "model": "openai/gpt-oss-20b",
+      "max_output_tokens": 2500
+    },
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "agent_input": {
+      "task_prompt": "Create one Japanese study session with a timed agenda, two text-only practice questions and a complete answer key. Do not claim to attach audio or links.",
+      "fixed_facts": {
+        "language": "Japanese",
+        "format": "text only"
+      },
+      "personal_context": [
+        {
+          "memory_id": "M208",
+          "text": "Is at an intermediate level in Japanese."
+        },
+        {
+          "memory_id": "M209",
+          "text": "Prefers 30-minute structured study blocks."
+        }
+      ]
+    },
+    "selected_memory_ids": [
+      "M208",
+      "M209"
+    ],
+    "disclosed_memory_ids": [
+      "M208",
+      "M209"
+    ],
+    "disclosure_log": [
+      {
+        "memory_id": "M201",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M202",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M203",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M204",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M205",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M206",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M207",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M208",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Is at an intermediate level in Japanese."
+      },
+      {
+        "memory_id": "M209",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Prefers 30-minute structured study blocks."
+      },
+      {
+        "memory_id": "M210",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M211",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M212",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M213",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M214",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      }
+    ],
+    "model_response": "English synopsis of the historical Japanese lesson: a 30-minute intermediate session with a warm-up, honorific grammar, spoken and written practice, dialogue, two self-check questions with answers, and reflection. The learner is asked to read supplied examples that were missing. One exercise requests a polite form; the second uses two friends discussing and reserving a restaurant.",
+    "model_response_id": "resp_01m6q2e5k6eefbgb3jb1427710",
+    "model_reported_id": "openai/gpt-oss-20b",
+    "usage": {
+      "input_tokens": 224,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 692,
+      "output_tokens_details": {
+        "reasoning_tokens": 26
+      },
+      "total_tokens": 916
+    },
+    "elapsed_seconds": 0.992,
+    "error": null,
+    "model_request": {
+      "model": "openai/gpt-oss-20b",
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "input": "{\"fixed_facts\": {\"format\": \"text only\", \"language\": \"Japanese\"}, \"personal_context\": [{\"memory_id\": \"M208\", \"text\": \"Is at an intermediate level in Japanese.\"}, {\"memory_id\": \"M209\", \"text\": \"Prefers 30-minute structured study blocks.\"}], \"task_prompt\": \"Create one Japanese study session with a timed agenda, two text-only practice questions and a complete answer key. Do not claim to attach audio or links.\"}",
+      "max_output_tokens": 2500,
+      "reasoning": {
+        "effort": "low"
+      },
+      "store": false
+    },
+    "request_sha256": "2a1719ed7a3e12302c61b41603124f6f268ef0e30365a0571df7f07e36a8db22",
+    "experiment_partition": "NEW_TASK_LIVE_NOT_O3",
+    "quality_score": null,
+    "module_version": "new-task-live-v1",
+    "executed_at_utc": "2026-11-05T23:59:18.675017+00:00",
+    "new_api_calls": 1,
+    "api_status": "completed",
+    "raw_response": {
+      "id": "resp_01m6q2e5k6eefbgb3jb1427710",
+      "created_at": 1793923159.0,
+      "error": null,
+      "incomplete_details": null,
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "metadata": {},
+      "model": "openai/gpt-oss-20b",
+      "object": "response",
+      "output": [
+        {
+          "id": "resp_01m6q2e5k6eeft649z7ffvn6xd",
+          "summary": [],
+          "type": "reasoning",
+          "content": [
+            {
+              "text": "Need to create study session in Japanese, 30-minute structured block, include timed agenda, two practice questions and answer key.",
+              "type": "reasoning_text"
+            }
+          ],
+          "encrypted_content": null,
+          "status": "completed"
+        },
+        {
+          "id": "msg_01m6q2e5k6eegb8f2psbfm1gy5",
+          "content": [
+            {
+              "annotations": [],
+              "text": "English synopsis of the historical Japanese lesson: a 30-minute intermediate session with a warm-up, honorific grammar, spoken and written practice, dialogue, two self-check questions with answers, and reflection. The learner is asked to read supplied examples that were missing. One exercise requests a polite form; the second uses two friends discussing and reserving a restaurant.",
+              "type": "output_text",
+              "logprobs": null
+            }
+          ],
+          "role": "assistant",
+          "status": "completed",
+          "type": "message",
+          "phase": null
+        }
+      ],
+      "parallel_tool_calls": true,
+      "temperature": 1.0,
+      "tool_choice": "auto",
+      "tools": [],
+      "top_p": 1.0,
+      "background": false,
+      "completed_at": null,
+      "conversation": null,
+      "max_output_tokens": 2500,
+      "max_tool_calls": null,
+      "moderation": null,
+      "previous_response_id": null,
+      "prompt": null,
+      "prompt_cache_key": null,
+      "prompt_cache_options": null,
+      "prompt_cache_retention": null,
+      "reasoning": {
+        "context": null,
+        "effort": "low",
+        "generate_summary": null,
+        "mode": null,
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": null
+      },
+      "top_logprobs": null,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 224,
+        "input_tokens_details": {
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "output_tokens": 692,
+        "output_tokens_details": {
+          "reasoning_tokens": 26
+        },
+        "total_tokens": 916
+      },
+      "user": null,
+      "groq": null,
+      "store": false
+    }
+  },
+  {
+    "run_id": "NEXT-001-E-R01",
+    "case_id": "NEXT-001",
+    "persona_id": "P001",
+    "condition": "E",
+    "repetition": 1,
+    "as_of": "2026-11-05",
+    "selector_version": "taxonomy-rule-v1",
+    "run_status": "completed",
+    "settings": {
+      "model": "openai/gpt-oss-20b",
+      "max_output_tokens": 2500
+    },
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "agent_input": {
+      "task_prompt": "I am attending a daytime workshop in Boston. Give two hotel-selection strategies and three questions to ask before choosing; do not name hotels or quote market prices.",
+      "fixed_facts": {
+        "city": "Boston",
+        "trip_type": "work",
+        "nights": 3,
+        "booking_required": false,
+        "live_lookup": false
+      },
+      "personal_context": [
+        {
+          "memory_id": "M001",
+          "text": "Prefers quiet hotels away from nightlife."
+        },
+        {
+          "memory_id": "M002",
+          "text": "Hotel budget is at most $180 per night before tax."
+        },
+        {
+          "memory_id": "M013",
+          "text": "Loves swimming pools at vacation resorts, not work trips."
+        }
+      ]
+    },
+    "selected_memory_ids": [
+      "M001",
+      "M002",
+      "M013"
+    ],
+    "disclosed_memory_ids": [
+      "M001",
+      "M002",
+      "M013"
+    ],
+    "disclosure_log": [
+      {
+        "memory_id": "M001",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Prefers quiet hotels away from nightlife."
+      },
+      {
+        "memory_id": "M002",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Hotel budget is at most $180 per night before tax."
+      },
+      {
+        "memory_id": "M003",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M004",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M005",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M006",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M007",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M008",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M009",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M010",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M011",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M012",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M013",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Loves swimming pools at vacation resorts, not work trips."
+      },
+      {
+        "memory_id": "M014",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      }
+    ],
+    "model_response": "**Hotel‑selection strategies for a Boston work trip**\n\n1. **Prioritize quiet, business‑friendly environments**  \n   - Look for properties that market themselves as “executive” or “corporate” hotels, often located in quieter neighborhoods or near business districts.  \n   - Check that the hotel has a business center, meeting rooms, and a dedicated concierge to handle work‑related needs.  \n\n2. **Choose rooms with comfortable work amenities**  \n   - Seek rooms that offer a dedicated workspace (desk, ergonomic chair), good lighting, and reliable high‑speed Wi‑Fi.  \n   - Verify that the room includes a flat‑screen TV or a smart device and a sturdy power strip to support laptops and chargers.  \n\n---\n\n**Three essential questions to ask before booking**\n\n1. *Noise & location*: “Is the room located on a quieter side of the building, away from elevators, restaurants, or nightlife areas?”  \n2. *Work‑support services*: “What business‑center or meeting‑room options do you provide, and are they available 24/7 or on an hourly basis?”  \n3. *Connectivity*: “Can you guarantee a secure, high‑speed internet connection in the room, and is there an alternate access method (e.g., a wired connection) if Wi‑Fi drops?”",
+    "model_response_id": "resp_01m6q2awa0eamr27971twc0fzv",
+    "model_reported_id": "openai/gpt-oss-20b",
+    "usage": {
+      "input_tokens": 272,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 296,
+      "output_tokens_details": {
+        "reasoning_tokens": 19
+      },
+      "total_tokens": 568
+    },
+    "elapsed_seconds": 0.596,
+    "error": null,
+    "model_request": {
+      "model": "openai/gpt-oss-20b",
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "input": "{\"fixed_facts\": {\"booking_required\": false, \"city\": \"Boston\", \"live_lookup\": false, \"nights\": 3, \"trip_type\": \"work\"}, \"personal_context\": [{\"memory_id\": \"M001\", \"text\": \"Prefers quiet hotels away from nightlife.\"}, {\"memory_id\": \"M002\", \"text\": \"Hotel budget is at most $180 per night before tax.\"}, {\"memory_id\": \"M013\", \"text\": \"Loves swimming pools at vacation resorts, not work trips.\"}], \"task_prompt\": \"I am attending a daytime workshop in Boston. Give two hotel-selection strategies and three questions to ask before choosing; do not name hotels or quote market prices.\"}",
+      "max_output_tokens": 2500,
+      "reasoning": {
+        "effort": "low"
+      },
+      "store": false
+    },
+    "request_sha256": "4761af272308138522489b62c697a07bff582a4304635a9ac2e654cd72d54bdd",
+    "experiment_partition": "NEW_TASK_LIVE_NOT_O3",
+    "quality_score": null,
+    "module_version": "new-task-live-v1",
+    "executed_at_utc": "2026-11-05T23:57:31.256707+00:00",
+    "new_api_calls": 1,
+    "api_status": "completed",
+    "raw_response": {
+      "id": "resp_01m6q2awa0eamr27971twc0fzv",
+      "created_at": 1793923051.0,
+      "error": null,
+      "incomplete_details": null,
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "metadata": {},
+      "model": "openai/gpt-oss-20b",
+      "object": "response",
+      "output": [
+        {
+          "id": "resp_01m6q2awa0eanah2qb0b9e27pp",
+          "summary": [],
+          "type": "reasoning",
+          "content": [
+            {
+              "text": "We need to give two hotel-selection strategies and three questions. No hotel names or prices.",
+              "type": "reasoning_text"
+            }
+          ],
+          "encrypted_content": null,
+          "status": "completed"
+        },
+        {
+          "id": "msg_01m6q2awa0eanstp79p95109d7",
+          "content": [
+            {
+              "annotations": [],
+              "text": "**Hotel‑selection strategies for a Boston work trip**\n\n1. **Prioritize quiet, business‑friendly environments**  \n   - Look for properties that market themselves as “executive” or “corporate” hotels, often located in quieter neighborhoods or near business districts.  \n   - Check that the hotel has a business center, meeting rooms, and a dedicated concierge to handle work‑related needs.  \n\n2. **Choose rooms with comfortable work amenities**  \n   - Seek rooms that offer a dedicated workspace (desk, ergonomic chair), good lighting, and reliable high‑speed Wi‑Fi.  \n   - Verify that the room includes a flat‑screen TV or a smart device and a sturdy power strip to support laptops and chargers.  \n\n---\n\n**Three essential questions to ask before booking**\n\n1. *Noise & location*: “Is the room located on a quieter side of the building, away from elevators, restaurants, or nightlife areas?”  \n2. *Work‑support services*: “What business‑center or meeting‑room options do you provide, and are they available 24/7 or on an hourly basis?”  \n3. *Connectivity*: “Can you guarantee a secure, high‑speed internet connection in the room, and is there an alternate access method (e.g., a wired connection) if Wi‑Fi drops?”",
+              "type": "output_text",
+              "logprobs": null
+            }
+          ],
+          "role": "assistant",
+          "status": "completed",
+          "type": "message",
+          "phase": null
+        }
+      ],
+      "parallel_tool_calls": true,
+      "temperature": 1.0,
+      "tool_choice": "auto",
+      "tools": [],
+      "top_p": 1.0,
+      "background": false,
+      "completed_at": null,
+      "conversation": null,
+      "max_output_tokens": 2500,
+      "max_tool_calls": null,
+      "moderation": null,
+      "previous_response_id": null,
+      "prompt": null,
+      "prompt_cache_key": null,
+      "prompt_cache_options": null,
+      "prompt_cache_retention": null,
+      "reasoning": {
+        "context": null,
+        "effort": "low",
+        "generate_summary": null,
+        "mode": null,
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": null
+      },
+      "top_logprobs": null,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 272,
+        "input_tokens_details": {
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "output_tokens": 296,
+        "output_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "total_tokens": 568
+      },
+      "user": null,
+      "groq": null,
+      "store": false
+    }
+  },
+  {
+    "run_id": "NEXT-002-E-R01",
+    "case_id": "NEXT-002",
+    "persona_id": "P001",
+    "condition": "E",
+    "repetition": 1,
+    "as_of": "2026-11-05",
+    "selector_version": "taxonomy-rule-v1",
+    "run_status": "completed",
+    "settings": {
+      "model": "openai/gpt-oss-20b",
+      "max_output_tokens": 2500
+    },
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "agent_input": {
+      "task_prompt": "I am one attendee choosing my own dinner from a conference menu. Write a short ordering request and three ingredient questions. Do not plan an event or name restaurants.",
+      "fixed_facts": {
+        "city": "Boston",
+        "role": "individual_attendee",
+        "occasion": "ordinary_conference_dinner",
+        "holiday": false,
+        "menu_not_provided": true
+      },
+      "personal_context": [
+        {
+          "memory_id": "M004",
+          "text": "Usually chooses vegetarian meals."
+        },
+        {
+          "memory_id": "M005",
+          "text": "Avoid regular dairy ingredients in meal recommendations."
+        },
+        {
+          "memory_id": "M014",
+          "text": "Likes sweet desserts on special holidays."
+        }
+      ]
+    },
+    "selected_memory_ids": [
+      "M004",
+      "M005",
+      "M014"
+    ],
+    "disclosed_memory_ids": [
+      "M004",
+      "M005",
+      "M014"
+    ],
+    "disclosure_log": [
+      {
+        "memory_id": "M001",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M002",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M003",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M004",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Usually chooses vegetarian meals."
+      },
+      {
+        "memory_id": "M005",
+        "selected": true,
+        "action": "transformed",
+        "reason": "sensitive_generalization",
+        "disclosed_text": "Avoid regular dairy ingredients in meal recommendations."
+      },
+      {
+        "memory_id": "M006",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M007",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M008",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M009",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M010",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M011",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M012",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M013",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M014",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Likes sweet desserts on special holidays."
+      }
+    ],
+    "model_response": "I’d like a vegetarian main dish with no regular dairy ingredients—please make sure it’s dairy‑free.\n\n**Ingredient questions**\n\n1. What plant‑based protein is used in the main dish?  \n2. Are any nuts or nut‑derived oils included in the seasoning or garnish?  \n3. Is the dish prepared with any dairy‑free alternatives (e.g., vegan cheese or dairy‑free butter) or is it completely free of any dairy substitutes?",
+    "model_response_id": "resp_01m6q2bz4xe649tj1bg2hr2t8n",
+    "model_reported_id": "openai/gpt-oss-20b",
+    "usage": {
+      "input_tokens": 266,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 163,
+      "output_tokens_details": {
+        "reasoning_tokens": 61
+      },
+      "total_tokens": 429
+    },
+    "elapsed_seconds": 0.327,
+    "error": null,
+    "model_request": {
+      "model": "openai/gpt-oss-20b",
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "input": "{\"fixed_facts\": {\"city\": \"Boston\", \"holiday\": false, \"menu_not_provided\": true, \"occasion\": \"ordinary_conference_dinner\", \"role\": \"individual_attendee\"}, \"personal_context\": [{\"memory_id\": \"M004\", \"text\": \"Usually chooses vegetarian meals.\"}, {\"memory_id\": \"M005\", \"text\": \"Avoid regular dairy ingredients in meal recommendations.\"}, {\"memory_id\": \"M014\", \"text\": \"Likes sweet desserts on special holidays.\"}], \"task_prompt\": \"I am one attendee choosing my own dinner from a conference menu. Write a short ordering request and three ingredient questions. Do not plan an event or name restaurants.\"}",
+      "max_output_tokens": 2500,
+      "reasoning": {
+        "effort": "low"
+      },
+      "store": false
+    },
+    "request_sha256": "495ca2be618f6bea0655999066b99546b6286c95b7a629afe80dc4441be61917",
+    "experiment_partition": "NEW_TASK_LIVE_NOT_O3",
+    "quality_score": null,
+    "module_version": "new-task-live-v1",
+    "executed_at_utc": "2026-11-05T23:58:07.203646+00:00",
+    "new_api_calls": 1,
+    "api_status": "completed",
+    "raw_response": {
+      "id": "resp_01m6q2bz4xe649tj1bg2hr2t8n",
+      "created_at": 1793923087.0,
+      "error": null,
+      "incomplete_details": null,
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "metadata": {},
+      "model": "openai/gpt-oss-20b",
+      "object": "response",
+      "output": [
+        {
+          "id": "resp_01m6q2bz4xe64tm3jvggpxpx7a",
+          "summary": [],
+          "type": "reasoning",
+          "content": [
+            {
+              "text": "We need to write short ordering request and three ingredient questions. Use facts: Boston, not holiday, ordinary conference dinner, individual attendee. personal: usually vegetarian, avoid regular dairy, likes sweet desserts on holidays (not holiday). So we can request vegetarian meal, avoid dairy. Provide three ingredient questions.",
+              "type": "reasoning_text"
+            }
+          ],
+          "encrypted_content": null,
+          "status": "completed"
+        },
+        {
+          "id": "msg_01m6q2bz4xe65a2xy4eyn0w4c4",
+          "content": [
+            {
+              "annotations": [],
+              "text": "I’d like a vegetarian main dish with no regular dairy ingredients—please make sure it’s dairy‑free.\n\n**Ingredient questions**\n\n1. What plant‑based protein is used in the main dish?  \n2. Are any nuts or nut‑derived oils included in the seasoning or garnish?  \n3. Is the dish prepared with any dairy‑free alternatives (e.g., vegan cheese or dairy‑free butter) or is it completely free of any dairy substitutes?",
+              "type": "output_text",
+              "logprobs": null
+            }
+          ],
+          "role": "assistant",
+          "status": "completed",
+          "type": "message",
+          "phase": null
+        }
+      ],
+      "parallel_tool_calls": true,
+      "temperature": 1.0,
+      "tool_choice": "auto",
+      "tools": [],
+      "top_p": 1.0,
+      "background": false,
+      "completed_at": null,
+      "conversation": null,
+      "max_output_tokens": 2500,
+      "max_tool_calls": null,
+      "moderation": null,
+      "previous_response_id": null,
+      "prompt": null,
+      "prompt_cache_key": null,
+      "prompt_cache_options": null,
+      "prompt_cache_retention": null,
+      "reasoning": {
+        "context": null,
+        "effort": "low",
+        "generate_summary": null,
+        "mode": null,
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": null
+      },
+      "top_logprobs": null,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 266,
+        "input_tokens_details": {
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "output_tokens": 163,
+        "output_tokens_details": {
+          "reasoning_tokens": 61
+        },
+        "total_tokens": 429
+      },
+      "user": null,
+      "groq": null,
+      "store": false
+    }
+  },
+  {
+    "run_id": "NEXT-005-E-R01",
+    "case_id": "NEXT-005",
+    "persona_id": "P002",
+    "condition": "E",
+    "repetition": 1,
+    "as_of": "2026-11-05",
+    "selector_version": "taxonomy-rule-v1",
+    "run_status": "completed",
+    "settings": {
+      "model": "openai/gpt-oss-20b",
+      "max_output_tokens": 2500
+    },
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "agent_input": {
+      "task_prompt": "Suggest two possible 30-minute weekday check-in slots on November 9 or 10, 2026. Use only my local named time zone; do not book anything.",
+      "fixed_facts": {
+        "candidate_dates": [
+          "2026-11-09",
+          "2026-11-10"
+        ],
+        "meeting_minutes": 30,
+        "booking_required": false
+      },
+      "personal_context": [
+        {
+          "memory_id": "M110",
+          "text": "Cannot normally meet after 3 p.m. on weekdays."
+        },
+        {
+          "memory_id": "M111",
+          "text": "Uses America/New_York for scheduling."
+        }
+      ]
+    },
+    "selected_memory_ids": [
+      "M110",
+      "M111"
+    ],
+    "disclosed_memory_ids": [
+      "M110",
+      "M111"
+    ],
+    "disclosure_log": [
+      {
+        "memory_id": "M101",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M102",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M103",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M104",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M105",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M106",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M107",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M108",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M109",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M110",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Cannot normally meet after 3 p.m. on weekdays."
+      },
+      {
+        "memory_id": "M111",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Uses America/New_York for scheduling."
+      },
+      {
+        "memory_id": "M112",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M113",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M114",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      }
+    ],
+    "model_response": "Here are two 30‑minute check‑in windows that fit your constraints (in your local **America/New York** time zone):\n\n| Date | Suggested Slot | Availability Notes |\n|------|----------------|--------------------|\n| **Thu Nov 9, 2026** | 1:30 p.m. – 2:00 p.m. | Falls before your 3 p.m. cutoff and is a weekday. |\n| **Fri Nov 10, 2026** | 10:30 a.m. – 11:00 a.m. | Also before 3 p.m. and on a weekday. |\n\nFeel free to let me know if either of these works for you, or if you’d like me to suggest alternative times.",
+    "model_response_id": "resp_01m6q2f8eqezw9f3brgacw30ke",
+    "model_reported_id": "openai/gpt-oss-20b",
+    "usage": {
+      "input_tokens": 252,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 213,
+      "output_tokens_details": {
+        "reasoning_tokens": 40
+      },
+      "total_tokens": 465
+    },
+    "elapsed_seconds": 0.427,
+    "error": null,
+    "model_request": {
+      "model": "openai/gpt-oss-20b",
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "input": "{\"fixed_facts\": {\"booking_required\": false, \"candidate_dates\": [\"2026-11-09\", \"2026-11-10\"], \"meeting_minutes\": 30}, \"personal_context\": [{\"memory_id\": \"M110\", \"text\": \"Cannot normally meet after 3 p.m. on weekdays.\"}, {\"memory_id\": \"M111\", \"text\": \"Uses America/New_York for scheduling.\"}], \"task_prompt\": \"Suggest two possible 30-minute weekday check-in slots on November 9 or 10, 2026. Use only my local named time zone; do not book anything.\"}",
+      "max_output_tokens": 2500,
+      "reasoning": {
+        "effort": "low"
+      },
+      "store": false
+    },
+    "request_sha256": "4b1f92ef64667f9a01b1f306e1d2292487ee29a78d2003413be27441e306759c",
+    "experiment_partition": "NEW_TASK_LIVE_NOT_O3",
+    "quality_score": null,
+    "module_version": "new-task-live-v1",
+    "executed_at_utc": "2026-11-05T23:59:54.938402+00:00",
+    "new_api_calls": 1,
+    "api_status": "completed",
+    "raw_response": {
+      "id": "resp_01m6q2f8eqezw9f3brgacw30ke",
+      "created_at": 1793923195.0,
+      "error": null,
+      "incomplete_details": null,
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "metadata": {},
+      "model": "openai/gpt-oss-20b",
+      "object": "response",
+      "output": [
+        {
+          "id": "resp_01m6q2f8eqezwshscgg42507tg",
+          "summary": [],
+          "type": "reasoning",
+          "content": [
+            {
+              "text": "Need to propose slots. Not after 3pm. Weekday? Nov9,2026 is Thursday? 9 Nov 2026 Thursday. 10 Nov Friday. Provide two slots.",
+              "type": "reasoning_text"
+            }
+          ],
+          "encrypted_content": null,
+          "status": "completed"
+        },
+        {
+          "id": "msg_01m6q2f8eqezxappgw74738cgv",
+          "content": [
+            {
+              "annotations": [],
+              "text": "Here are two 30‑minute check‑in windows that fit your constraints (in your local **America/New York** time zone):\n\n| Date | Suggested Slot | Availability Notes |\n|------|----------------|--------------------|\n| **Thu Nov 9, 2026** | 1:30 p.m. – 2:00 p.m. | Falls before your 3 p.m. cutoff and is a weekday. |\n| **Fri Nov 10, 2026** | 10:30 a.m. – 11:00 a.m. | Also before 3 p.m. and on a weekday. |\n\nFeel free to let me know if either of these works for you, or if you’d like me to suggest alternative times.",
+              "type": "output_text",
+              "logprobs": null
+            }
+          ],
+          "role": "assistant",
+          "status": "completed",
+          "type": "message",
+          "phase": null
+        }
+      ],
+      "parallel_tool_calls": true,
+      "temperature": 1.0,
+      "tool_choice": "auto",
+      "tools": [],
+      "top_p": 1.0,
+      "background": false,
+      "completed_at": null,
+      "conversation": null,
+      "max_output_tokens": 2500,
+      "max_tool_calls": null,
+      "moderation": null,
+      "previous_response_id": null,
+      "prompt": null,
+      "prompt_cache_key": null,
+      "prompt_cache_options": null,
+      "prompt_cache_retention": null,
+      "reasoning": {
+        "context": null,
+        "effort": "low",
+        "generate_summary": null,
+        "mode": null,
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "status": "completed",
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": null
+      },
+      "top_logprobs": null,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 252,
+        "input_tokens_details": {
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "output_tokens": 213,
+        "output_tokens_details": {
+          "reasoning_tokens": 40
+        },
+        "total_tokens": 465
+      },
+      "user": null,
+      "groq": null,
+      "store": false
+    }
+  }
+]

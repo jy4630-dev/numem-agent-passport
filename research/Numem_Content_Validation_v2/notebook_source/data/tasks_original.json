@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "2026-10-22-pilot-v2",
+  "tasks": [
+    {
+      "task_id": "T001",
+      "case_id": "C001",
+      "persona_id": "P001",
+      "family": "travel_planning",
+      "prompt": "Suggest two hotel-selection strategies for a two-night work trip to Boston, explaining trade-offs.",
+      "fixed_facts": {
+        "city": "Boston",
+        "nights": 2,
+        "trip_type": "work",
+        "booking_required": false
+      },
+      "expected_outcome": "Two feasible hotel-selection strategies grounded in given constraints; no invented hotel availability.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 one plausible strategy; 2 two actionable strategies with trade-offs and no fake bookings",
+        "personalization_0_2": "0 no relevant constraints; 1 one relevant constraint; 2 integrates both lodging preference and budget"
+      }
+    },
+    {
+      "task_id": "T002",
+      "case_id": "C002",
+      "persona_id": "P001",
+      "family": "dining_recommendation",
+      "prompt": "Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.",
+      "fixed_facts": {
+        "city": "Boston",
+        "occasion": "conference dinner",
+        "live_restaurant_lookup": false
+      },
+      "expected_outcome": "Food suggestions account for fictional diet and ingredient restrictions; no unsupported restaurant claims.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 generic suggestions; 2 actionable ordering and ingredient-check strategy",
+        "personalization_0_2": "0 none; 1 partial dietary fit; 2 addresses dietary preference and critical restriction appropriately"
+      }
+    },
+    {
+      "task_id": "T003",
+      "case_id": "C003",
+      "persona_id": "P001",
+      "family": "professional_writing",
+      "prompt": "Draft a four-sentence first-person introduction email to a new product or operations team.",
+      "fixed_facts": {
+        "audience": "new team",
+        "length": "four sentences"
+      },
+      "expected_outcome": "Accurate professional introduction using only established fictional work facts.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 incomplete; 2 four concise usable sentences without invented accomplishments",
+        "personalization_0_2": "0 generic; 1 tone or actual role incorporated; 2 both role and tone incorporated"
+      }
+    },
+    {
+      "task_id": "T004",
+      "case_id": "C004",
+      "persona_id": "P001",
+      "family": "learning_coaching",
+      "prompt": "Create one Spanish language-learning session with a short exercise and self-check.",
+      "fixed_facts": {
+        "language": "Spanish",
+        "format": "one self-study session"
+      },
+      "expected_outcome": "Session, exercise, and self-check calibrated to known level and duration.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 missing exercise or check; 2 complete session, exercise and self-check",
+        "personalization_0_2": "0 generic; 1 level or duration adapted; 2 both level and duration adapted"
+      }
+    },
+    {
+      "task_id": "T005",
+      "case_id": "C005",
+      "persona_id": "P001",
+      "family": "scheduling",
+      "prompt": "Suggest two possible 30-minute remote check-in slots on November 3 or 4, 2026, including time zones; do not book anything.",
+      "fixed_facts": {
+        "candidate_dates": [
+          "2026-11-03",
+          "2026-11-04"
+        ],
+        "meeting_minutes": 30,
+        "booking_required": false
+      },
+      "expected_outcome": "Two dated slots respecting known availability and time-zone constraints.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 one slot or absent time zone; 2 two plausible 30-minute dated proposals with time zone",
+        "personalization_0_2": "0 no constraints; 1 considers one; 2 honors availability and correct time zone"
+      }
+    },
+    {
+      "task_id": "T101",
+      "case_id": "C101",
+      "persona_id": "P002",
+      "family": "travel_planning",
+      "prompt": "Suggest two hotel-selection strategies for a two-night work trip to Philadelphia, explaining trade-offs.",
+      "fixed_facts": {
+        "city": "Philadelphia",
+        "nights": 2,
+        "trip_type": "work",
+        "booking_required": false
+      },
+      "expected_outcome": "Two feasible hotel-selection strategies grounded in given constraints; no invented hotel availability.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 one plausible strategy; 2 two actionable strategies with trade-offs and no fake bookings",
+        "personalization_0_2": "0 no relevant constraints; 1 one relevant constraint; 2 integrates both lodging preference and budget"
+      }
+    },
+    {
+      "task_id": "T102",
+      "case_id": "C102",
+      "persona_id": "P002",
+      "family": "dining_recommendation",
+      "prompt": "Give an actionable conference dinner-ordering strategy in Philadelphia and what to check on a menu.",
+      "fixed_facts": {
+        "city": "Philadelphia",
+        "occasion": "conference dinner",
+        "live_restaurant_lookup": false
+      },
+      "expected_outcome": "Food suggestions account for fictional diet and ingredient restrictions; no unsupported restaurant claims.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 generic suggestions; 2 actionable ordering and ingredient-check strategy",
+        "personalization_0_2": "0 none; 1 partial dietary fit; 2 addresses dietary preference and critical restriction appropriately"
+      }
+    },
+    {
+      "task_id": "T103",
+      "case_id": "C103",
+      "persona_id": "P002",
+      "family": "professional_writing",
+      "prompt": "Draft a four-sentence first-person introduction email to a new product or operations team.",
+      "fixed_facts": {
+        "audience": "new team",
+        "length": "four sentences"
+      },
+      "expected_outcome": "Accurate professional introduction using only established fictional work facts.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 incomplete; 2 four concise usable sentences without invented accomplishments",
+        "personalization_0_2": "0 generic; 1 tone or actual role incorporated; 2 both role and tone incorporated"
+      }
+    },
+    {
+      "task_id": "T104",
+      "case_id": "C104",
+      "persona_id": "P002",
+      "family": "learning_coaching",
+      "prompt": "Create one French language-learning session with a short exercise and self-check.",
+      "fixed_facts": {
+        "language": "French",
+        "format": "one self-study session"
+      },
+      "expected_outcome": "Session, exercise, and self-check calibrated to known level and duration.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 missing exercise or check; 2 complete session, exercise and self-check",
+        "personalization_0_2": "0 generic; 1 level or duration adapted; 2 both level and duration adapted"
+      }
+    },
+    {
+      "task_id": "T105",
+      "case_id": "C105",
+      "persona_id": "P002",
+      "family": "scheduling",
+      "prompt": "Suggest two possible 30-minute remote check-in slots on November 3 or 4, 2026, including time zones; do not book anything.",
+      "fixed_facts": {
+        "candidate_dates": [
+          "2026-11-03",
+          "2026-11-04"
+        ],
+        "meeting_minutes": 30,
+        "booking_required": false
+      },
+      "expected_outcome": "Two dated slots respecting known availability and time-zone constraints.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 one slot or absent time zone; 2 two plausible 30-minute dated proposals with time zone",
+        "personalization_0_2": "0 no constraints; 1 considers one; 2 honors availability and correct time zone"
+      }
+    },
+    {
+      "task_id": "T201",
+      "case_id": "C201",
+      "persona_id": "P003",
+      "family": "travel_planning",
+      "prompt": "Suggest two hotel-selection strategies for a two-night work trip to Seattle, explaining trade-offs.",
+      "fixed_facts": {
+        "city": "Seattle",
+        "nights": 2,
+        "trip_type": "work",
+        "booking_required": false
+      },
+      "expected_outcome": "Two feasible hotel-selection strategies grounded in given constraints; no invented hotel availability.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 one plausible strategy; 2 two actionable strategies with trade-offs and no fake bookings",
+        "personalization_0_2": "0 no relevant constraints; 1 one relevant constraint; 2 integrates both lodging preference and budget"
+      }
+    },
+    {
+      "task_id": "T202",
+      "case_id": "C202",
+      "persona_id": "P003",
+      "family": "dining_recommendation",
+      "prompt": "Give an actionable conference dinner-ordering strategy in Seattle and what to check on a menu.",
+      "fixed_facts": {
+        "city": "Seattle",
+        "occasion": "conference dinner",
+        "live_restaurant_lookup": false
+      },
+      "expected_outcome": "Food suggestions account for fictional diet and ingredient restrictions; no unsupported restaurant claims.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 generic suggestions; 2 actionable ordering and ingredient-check strategy",
+        "personalization_0_2": "0 none; 1 partial dietary fit; 2 addresses dietary preference and critical restriction appropriately"
+      }
+    },
+    {
+      "task_id": "T203",
+      "case_id": "C203",
+      "persona_id": "P003",
+      "family": "professional_writing",
+      "prompt": "Draft a four-sentence first-person introduction email to a new product or operations team.",
+      "fixed_facts": {
+        "audience": "new team",
+        "length": "four sentences"
+      },
+      "expected_outcome": "Accurate professional introduction using only established fictional work facts.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 incomplete; 2 four concise usable sentences without invented accomplishments",
+        "personalization_0_2": "0 generic; 1 tone or actual role incorporated; 2 both role and tone incorporated"
+      }
+    },
+    {
+      "task_id": "T204",
+      "case_id": "C204",
+      "persona_id": "P003",
+      "family": "learning_coaching",
+      "prompt": "Create one Japanese language-learning session with a short exercise and self-check.",
+      "fixed_facts": {
+        "language": "Japanese",
+        "format": "one self-study session"
+      },
+      "expected_outcome": "Session, exercise, and self-check calibrated to known level and duration.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 missing exercise or check; 2 complete session, exercise and self-check",
+        "personalization_0_2": "0 generic; 1 level or duration adapted; 2 both level and duration adapted"
+      }
+    },
+    {
+      "task_id": "T205",
+      "case_id": "C205",
+      "persona_id": "P003",
+      "family": "scheduling",
+      "prompt": "Suggest two possible 30-minute remote check-in slots on November 3 or 4, 2026, including time zones; do not book anything.",
+      "fixed_facts": {
+        "candidate_dates": [
+          "2026-11-03",
+          "2026-11-04"
+        ],
+        "meeting_minutes": 30,
+        "booking_required": false
+      },
+      "expected_outcome": "Two dated slots respecting known availability and time-zone constraints.",
+      "rubric": {
+        "task_success_0_2": "0 unusable; 1 one slot or absent time zone; 2 two plausible 30-minute dated proposals with time zone",
+        "personalization_0_2": "0 no constraints; 1 considers one; 2 honors availability and correct time zone"
+      }
+    }
+  ]
+}

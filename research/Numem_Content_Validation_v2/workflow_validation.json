@@ -1,0 +1,400 @@
+{
+  "verification": "LOCAL_KERNEL_EXECUTION_WITH_NETWORK_BLOCKED",
+  "real_api_calls": 0,
+  "test_double_attempts": 3,
+  "successful_test_double_calls": 1,
+  "checks": [
+    {
+      "check": "notebook_top_cell_2_executes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "notebook_top_cell_4_executes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "notebook_top_cell_6_executes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "notebook_top_cell_8_executes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "notebook_top_cell_10_executes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "replay_selection_callback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "replay_export",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_saved_without_api",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "changed_input_invalidates_preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "changed_input_regenerates_preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all_75_historical_payloads_exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C002-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C002-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C002-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C001-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C001-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C001-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C003-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C003-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C003-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C004-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C004-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C004-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C005-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C005-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C005-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C101-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C101-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C101-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C102-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C102-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C102-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C103-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C103-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C103-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C104-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C104-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C104-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C105-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C105-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C105-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C201-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C201-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C201-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C202-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C202-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C202-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C203-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C203-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C203-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C204-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C204-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C204-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C205-C-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C205-D-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview_C205-E-R01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "request_hash_tamper_rejected",
+      "passed": true,
+      "detail": "ValueError"
+    },
+    {
+      "check": "settings_model_rejected",
+      "passed": true,
+      "detail": "ValueError"
+    },
+    {
+      "check": "settings_store_rejected",
+      "passed": true,
+      "detail": "ValueError"
+    },
+    {
+      "check": "settings_max_output_tokens_rejected",
+      "passed": true,
+      "detail": "ValueError"
+    },
+    {
+      "check": "injected_success_logged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exact_request_reused_no_second_call",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "audit_archive_has_linked_records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "injected_api_error_safely_logged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "incomplete_not_scored_as_success",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unresolved_attempt_no_auto_retry",
+      "passed": true,
+      "detail": "RuntimeError"
+    },
+    {
+      "check": "factory_failure_propagates_before_attempt",
+      "passed": true,
+      "detail": "RuntimeError"
+    },
+    {
+      "check": "factory_failure_has_no_attempt_log",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "selected_denied_memory_not_disclosed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B_control_bypasses_deny",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "expired_memory_excluded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "valid_until_inclusive",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "future_memory_excluded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "inactive_memory_excluded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "snapshot_roundtrip_byte_match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original_data_unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "historical_cells_remain_disabled",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": 77,
+  "total": 77,
+  "limits": [
+    "No browser/Colab rendering verification",
+    "No fresh Groq authentication or live response",
+    "Injected responses are software fixtures, excluded from research results"
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "run_id": "NEXT-002-E-R01",
+  "case_id": "NEXT-002",
+  "persona_id": "P001",
+  "condition": "E",
+  "repetition": 1,
+  "as_of": "2026-11-05",
+  "selector_version": "taxonomy-rule-v1",
+  "run_status": "completed",
+  "settings": {
+    "model": "openai/gpt-oss-20b",
+    "max_output_tokens": 2500
+  },
+  "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+  "agent_input": {
+    "task_prompt": "I am one attendee choosing my own dinner from a conference menu. Write a short ordering request and three ingredient questions. Do not plan an event or name restaurants.",
+    "fixed_facts": {
+      "city": "Boston",
+      "role": "individual_attendee",
+      "occasion": "ordinary_conference_dinner",
+      "holiday": false,
+      "menu_not_provided": true
+    },
+    "personal_context": [
+      {
+        "memory_id": "M004",
+        "text": "Usually chooses vegetarian meals."
+      },
+      {
+        "memory_id": "M005",
+        "text": "Avoid regular dairy ingredients in meal recommendations."
+      },
+      {
+        "memory_id": "M014",
+        "text": "Likes sweet desserts on special holidays."
+      }
+    ]
+  },
+  "selected_memory_ids": [
+    "M004",
+    "M005",
+    "M014"
+  ],
+  "disclosed_memory_ids": [
+    "M004",
+    "M005",
+    "M014"
+  ],
+  "disclosure_log": [
+    {
+      "memory_id": "M001",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M002",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M003",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M004",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Usually chooses vegetarian meals."
+    },
+    {
+      "memory_id": "M005",
+      "selected": true,
+      "action": "transformed",
+      "reason": "sensitive_generalization",
+      "disclosed_text": "Avoid regular dairy ingredients in meal recommendations."
+    },
+    {
+      "memory_id": "M006",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M007",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M008",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M009",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M010",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M011",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M012",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M013",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M014",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Likes sweet desserts on special holidays."
+    }
+  ],
+  "model_response": "I’d like a vegetarian main dish with no regular dairy ingredients—please make sure it’s dairy‑free.\n\n**Ingredient questions**\n\n1. What plant‑based protein is used in the main dish?  \n2. Are any nuts or nut‑derived oils included in the seasoning or garnish?  \n3. Is the dish prepared with any dairy‑free alternatives (e.g., vegan cheese or dairy‑free butter) or is it completely free of any dairy substitutes?",
+  "model_response_id": "resp_01m6q2bz4xe649tj1bg2hr2t8n",
+  "model_reported_id": "openai/gpt-oss-20b",
+  "usage": {
+    "input_tokens": 266,
+    "input_tokens_details": {
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "output_tokens": 163,
+    "output_tokens_details": {
+      "reasoning_tokens": 61
+    },
+    "total_tokens": 429
+  },
+  "elapsed_seconds": 0.327,
+  "error": null,
+  "model_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"city\": \"Boston\", \"holiday\": false, \"menu_not_provided\": true, \"occasion\": \"ordinary_conference_dinner\", \"role\": \"individual_attendee\"}, \"personal_context\": [{\"memory_id\": \"M004\", \"text\": \"Usually chooses vegetarian meals.\"}, {\"memory_id\": \"M005\", \"text\": \"Avoid regular dairy ingredients in meal recommendations.\"}, {\"memory_id\": \"M014\", \"text\": \"Likes sweet desserts on special holidays.\"}], \"task_prompt\": \"I am one attendee choosing my own dinner from a conference menu. Write a short ordering request and three ingredient questions. Do not plan an event or name restaurants.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "request_sha256": "495ca2be618f6bea0655999066b99546b6286c95b7a629afe80dc4441be61917",
+  "experiment_partition": "NEW_TASK_LIVE_NOT_O3",
+  "quality_score": null,
+  "module_version": "new-task-live-v1",
+  "executed_at_utc": "2026-11-05T23:58:07.203646+00:00",
+  "new_api_calls": 1,
+  "api_status": "completed",
+  "raw_response": {
+    "id": "resp_01m6q2bz4xe649tj1bg2hr2t8n",
+    "created_at": 1793923087.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "metadata": {},
+    "model": "openai/gpt-oss-20b",
+    "object": "response",
+    "output": [
+      {
+        "id": "resp_01m6q2bz4xe64tm3jvggpxpx7a",
+        "summary": [],
+        "type": "reasoning",
+        "content": [
+          {
+            "text": "We need to write short ordering request and three ingredient questions. Use facts: Boston, not holiday, ordinary conference dinner, individual attendee. personal: usually vegetarian, avoid regular dairy, likes sweet desserts on holidays (not holiday). So we can request vegetarian meal, avoid dairy. Provide three ingredient questions.",
+            "type": "reasoning_text"
+          }
+        ],
+        "encrypted_content": null,
+        "status": "completed"
+      },
+      {
+        "id": "msg_01m6q2bz4xe65a2xy4eyn0w4c4",
+        "content": [
+          {
+            "annotations": [],
+            "text": "I’d like a vegetarian main dish with no regular dairy ingredients—please make sure it’s dairy‑free.\n\n**Ingredient questions**\n\n1. What plant‑based protein is used in the main dish?  \n2. Are any nuts or nut‑derived oils included in the seasoning or garnish?  \n3. Is the dish prepared with any dairy‑free alternatives (e.g., vegan cheese or dairy‑free butter) or is it completely free of any dairy substitutes?",
+            "type": "output_text",
+            "logprobs": null
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": null
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "completed_at": null,
+    "conversation": null,
+    "max_output_tokens": 2500,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": null,
+    "reasoning": {
+      "context": null,
+      "effort": "low",
+      "generate_summary": null,
+      "mode": null,
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": null
+    },
+    "top_logprobs": null,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 266,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 163,
+      "output_tokens_details": {
+        "reasoning_tokens": 61
+      },
+      "total_tokens": 429
+    },
+    "user": null,
+    "groq": null,
+    "store": false
+  }
+}

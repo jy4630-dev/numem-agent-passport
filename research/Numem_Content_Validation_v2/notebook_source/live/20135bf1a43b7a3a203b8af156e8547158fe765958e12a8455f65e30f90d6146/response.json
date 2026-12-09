@@ -1,0 +1,263 @@
+{
+  "run_id": "NEXT-003-E-R01",
+  "case_id": "NEXT-003",
+  "persona_id": "P002",
+  "condition": "E",
+  "repetition": 1,
+  "as_of": "2026-11-05",
+  "selector_version": "taxonomy-rule-v1",
+  "run_status": "completed",
+  "settings": {
+    "model": "openai/gpt-oss-20b",
+    "max_output_tokens": 2500
+  },
+  "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+  "agent_input": {
+    "task_prompt": "Draft a three-sentence introduction to a new internal project team. Do not invent a name, employer, tenure or accomplishments.",
+    "fixed_facts": {
+      "audience": "new_internal_project_team",
+      "length": "three sentences"
+    },
+    "personal_context": [
+      {
+        "memory_id": "M106",
+        "text": "Prefers direct, friendly work messages without buzzwords."
+      },
+      {
+        "memory_id": "M107",
+        "text": "Works in supply-chain operations for a fictional logistics company."
+      }
+    ]
+  },
+  "selected_memory_ids": [
+    "M106",
+    "M107"
+  ],
+  "disclosed_memory_ids": [
+    "M106",
+    "M107"
+  ],
+  "disclosure_log": [
+    {
+      "memory_id": "M101",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M102",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M103",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M104",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M105",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M106",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Prefers direct, friendly work messages without buzzwords."
+    },
+    {
+      "memory_id": "M107",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Works in supply-chain operations for a fictional logistics company."
+    },
+    {
+      "memory_id": "M108",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M109",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M110",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M111",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M112",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M113",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M114",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    }
+  ],
+  "model_response": "Hey team! I’m excited to join you and bring my supply‑chain experience to our new project. Let’s collaborate closely and make the next phase a success.",
+  "model_response_id": "resp_01m6q2d252eems52595eha09gt",
+  "model_reported_id": "openai/gpt-oss-20b",
+  "usage": {
+    "input_tokens": 228,
+    "input_tokens_details": {
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "output_tokens": 68,
+    "output_tokens_details": {
+      "reasoning_tokens": 26
+    },
+    "total_tokens": 296
+  },
+  "elapsed_seconds": 0.5,
+  "error": null,
+  "model_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"audience\": \"new_internal_project_team\", \"length\": \"three sentences\"}, \"personal_context\": [{\"memory_id\": \"M106\", \"text\": \"Prefers direct, friendly work messages without buzzwords.\"}, {\"memory_id\": \"M107\", \"text\": \"Works in supply-chain operations for a fictional logistics company.\"}], \"task_prompt\": \"Draft a three-sentence introduction to a new internal project team. Do not invent a name, employer, tenure or accomplishments.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "request_sha256": "20135bf1a43b7a3a203b8af156e8547158fe765958e12a8455f65e30f90d6146",
+  "experiment_partition": "NEW_TASK_LIVE_NOT_O3",
+  "quality_score": null,
+  "module_version": "new-task-live-v1",
+  "executed_at_utc": "2026-11-05T23:58:42.875570+00:00",
+  "new_api_calls": 1,
+  "api_status": "completed",
+  "raw_response": {
+    "id": "resp_01m6q2d252eems52595eha09gt",
+    "created_at": 1793923123.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "metadata": {},
+    "model": "openai/gpt-oss-20b",
+    "object": "response",
+    "output": [
+      {
+        "id": "resp_01m6q2d252eenb2kh4j5pm05x4",
+        "summary": [],
+        "type": "reasoning",
+        "content": [
+          {
+            "text": "We need 3 sentences, direct friendly, no buzzwords. Use context: supply-chain ops, no invented name etc.",
+            "type": "reasoning_text"
+          }
+        ],
+        "encrypted_content": null,
+        "status": "completed"
+      },
+      {
+        "id": "msg_01m6q2d252eentnndgpj42qy8d",
+        "content": [
+          {
+            "annotations": [],
+            "text": "Hey team! I’m excited to join you and bring my supply‑chain experience to our new project. Let’s collaborate closely and make the next phase a success.",
+            "type": "output_text",
+            "logprobs": null
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": null
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "completed_at": null,
+    "conversation": null,
+    "max_output_tokens": 2500,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": null,
+    "reasoning": {
+      "context": null,
+      "effort": "low",
+      "generate_summary": null,
+      "mode": null,
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": null
+    },
+    "top_logprobs": null,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 228,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 68,
+      "output_tokens_details": {
+        "reasoning_tokens": 26
+      },
+      "total_tokens": 296
+    },
+    "user": null,
+    "groq": null,
+    "store": false
+  }
+}

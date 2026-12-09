@@ -1,0 +1,317 @@
+[
+  {
+    "case_id": "C001",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C001",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C001",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C002",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C002",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C002",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C003",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C003",
+    "comparison": "D minus B",
+    "T_delta": 1,
+    "P_delta": 0,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C003",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C004",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C004",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C004",
+    "comparison": "E minus B",
+    "T_delta": 1,
+    "P_delta": 0,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C005",
+    "comparison": "C minus B",
+    "T_delta": 1,
+    "P_delta": 1,
+    "combined_delta": 2
+  },
+  {
+    "case_id": "C005",
+    "comparison": "D minus B",
+    "T_delta": 1,
+    "P_delta": 1,
+    "combined_delta": 2
+  },
+  {
+    "case_id": "C005",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C101",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C101",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C101",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C102",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C102",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": -1,
+    "combined_delta": -1
+  },
+  {
+    "case_id": "C102",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C103",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C103",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C103",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C104",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": -1,
+    "combined_delta": -1
+  },
+  {
+    "case_id": "C104",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C104",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C105",
+    "comparison": "C minus B",
+    "T_delta": 1,
+    "P_delta": 1,
+    "combined_delta": 2
+  },
+  {
+    "case_id": "C105",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C105",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C201",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C201",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C201",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C202",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C202",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C202",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C203",
+    "comparison": "C minus B",
+    "T_delta": 1,
+    "P_delta": 0,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C203",
+    "comparison": "D minus B",
+    "T_delta": 1,
+    "P_delta": 0,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C203",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C204",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C204",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C204",
+    "comparison": "E minus B",
+    "T_delta": 0,
+    "P_delta": 1,
+    "combined_delta": 1
+  },
+  {
+    "case_id": "C205",
+    "comparison": "C minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C205",
+    "comparison": "D minus B",
+    "T_delta": 0,
+    "P_delta": 0,
+    "combined_delta": 0
+  },
+  {
+    "case_id": "C205",
+    "comparison": "E minus B",
+    "T_delta": 1,
+    "P_delta": 1,
+    "combined_delta": 2
+  }
+]

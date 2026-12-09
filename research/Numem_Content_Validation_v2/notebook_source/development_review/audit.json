@@ -1,0 +1,9 @@
+{
+  "protocol_hash": true,
+  "five_unique_runs": true,
+  "five_unique_response_ids": true,
+  "all_completed": true,
+  "exact_requests": true,
+  "exact_inputs_logs": true,
+  "no_incomplete_response": true
+}

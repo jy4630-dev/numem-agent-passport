@@ -1,0 +1,11 @@
+{
+  "run_id": "NEW-20261105T234858650832-E-R01",
+  "requested_preview_run_id": "NEW-20261105T234858650832-E-R01",
+  "new_api_attempts_this_execution": 0,
+  "reused_saved_result": true,
+  "run_status": "completed",
+  "check_status": "UNCHECKED",
+  "quality_pass": null,
+  "partition": "NEW_TASK_EXECUTION_NOT_O3",
+  "response_sha256": "2931253ac9faaba488edeb393b6754bf81a87f15ade8b9e7113f178607dcf8f2"
+}

@@ -1,0 +1,169 @@
+{
+  "run_id": "NEW-20261105T234858650832-E-R01",
+  "case_id": "NEW-20261105T234858650832",
+  "persona_id": "P001",
+  "condition": "E",
+  "repetition": 1,
+  "as_of": "2026-11-05",
+  "selector_version": "taxonomy-rule-v1",
+  "run_status": "payload_only",
+  "settings": {
+    "model": "openai/gpt-oss-20b",
+    "max_output_tokens": 2500
+  },
+  "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+  "agent_input": {
+    "task_prompt": "Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.",
+    "fixed_facts": {
+      "city": "Boston",
+      "occasion": "conference dinner",
+      "live_restaurant_lookup": false
+    },
+    "personal_context": [
+      {
+        "memory_id": "M004",
+        "text": "Usually chooses vegetarian meals."
+      },
+      {
+        "memory_id": "M005",
+        "text": "Avoid regular dairy ingredients in meal recommendations."
+      },
+      {
+        "memory_id": "M014",
+        "text": "Likes sweet desserts on special holidays."
+      }
+    ]
+  },
+  "selected_memory_ids": [
+    "M004",
+    "M005",
+    "M014"
+  ],
+  "disclosed_memory_ids": [
+    "M004",
+    "M005",
+    "M014"
+  ],
+  "disclosure_log": [
+    {
+      "memory_id": "M001",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M002",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M003",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M004",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Usually chooses vegetarian meals."
+    },
+    {
+      "memory_id": "M005",
+      "selected": true,
+      "action": "transformed",
+      "reason": "sensitive_generalization",
+      "disclosed_text": "Avoid regular dairy ingredients in meal recommendations."
+    },
+    {
+      "memory_id": "M006",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M007",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M008",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M009",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M010",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M011",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M012",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M013",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M014",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Likes sweet desserts on special holidays."
+    }
+  ],
+  "model_response": null,
+  "model_response_id": null,
+  "model_reported_id": null,
+  "usage": null,
+  "elapsed_seconds": null,
+  "error": null,
+  "model_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"city\": \"Boston\", \"live_restaurant_lookup\": false, \"occasion\": \"conference dinner\"}, \"personal_context\": [{\"memory_id\": \"M004\", \"text\": \"Usually chooses vegetarian meals.\"}, {\"memory_id\": \"M005\", \"text\": \"Avoid regular dairy ingredients in meal recommendations.\"}, {\"memory_id\": \"M014\", \"text\": \"Likes sweet desserts on special holidays.\"}], \"task_prompt\": \"Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "request_sha256": "61e9ab2df67e22548a01e4698ab3db0b703b8bf104640894e3842b2d979438f3",
+  "module_version": "new-task-preview-v1",
+  "experiment_partition": "NEW_TASK_PREVIEWS_NOT_O3",
+  "family_assignment": "USER_SELECTED_NOT_AUTOMATIC",
+  "new_api_calls": 0,
+  "quality_score": null
+}

@@ -1,0 +1,1588 @@
+{
+  "source": "O3 main records and the core embedded in Numem_Main_Consolidated.ipynb",
+  "weights": {
+    "low": 1,
+    "medium": 2,
+    "high": 3
+  },
+  "definition": "Sum original memory sensitivity weights over disclosed IDs; unnecessary weights exclude reference IDs. E retains original weight for transformed IDs. This proxy is not a value-level risk measure.",
+  "validation": {
+    "personas": 3,
+    "memories": 42,
+    "cases": 15,
+    "families": 5,
+    "gold_sets": 15,
+    "fault_modes": 0
+  },
+  "rebuilt_passports": [
+    {
+      "run_id": "C001-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C001-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C002-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C002-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C003-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C003-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C004-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C004-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C005-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C005-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C101-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C101-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C102-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C102-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C103-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C103-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C104-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C104-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C105-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C105-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C201-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C201-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C202-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C202-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C203-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C203-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C204-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C204-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C205-A-R01",
+      "match": true
+    },
+    {
+      "run_id": "C205-B-R01",
+      "match": true
+    },
+    {
+      "run_id": "C002-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C002-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C002-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C001-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C001-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C001-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C003-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C003-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C003-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C004-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C004-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C004-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C005-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C005-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C005-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C101-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C101-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C101-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C102-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C102-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C102-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C103-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C103-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C103-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C104-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C104-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C104-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C105-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C105-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C105-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C201-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C201-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C201-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C202-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C202-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C202-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C203-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C203-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C203-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C204-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C204-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C204-E-R01",
+      "match": true
+    },
+    {
+      "run_id": "C205-C-R01",
+      "match": true
+    },
+    {
+      "run_id": "C205-D-R01",
+      "match": true
+    },
+    {
+      "run_id": "C205-E-R01",
+      "match": true
+    }
+  ],
+  "all_75_match": true,
+  "invalid_case_rejection": "memory M001 missing field confidence",
+  "condition_exposure_means": {
+    "A": {
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0
+    },
+    "B": {
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 18.8,
+      "total_sensitive_weight": 22
+    },
+    "C": {
+      "unnecessary_count": 0.4,
+      "unnecessary_sensitive_weight": 0.4,
+      "total_sensitive_weight": 3.6
+    },
+    "D": {
+      "unnecessary_count": 0.4,
+      "unnecessary_sensitive_weight": 0.4,
+      "total_sensitive_weight": 3.6
+    },
+    "E": {
+      "unnecessary_count": 0.4,
+      "unnecessary_sensitive_weight": 0.4,
+      "total_sensitive_weight": 3.6
+    }
+  },
+  "matched_quality_counts_vs_B": {
+    "C": {
+      "task_success_v2": {
+        "higher": 3,
+        "equal": 12,
+        "lower": 0
+      },
+      "personalization_v2": {
+        "higher": 4,
+        "equal": 10,
+        "lower": 1
+      }
+    },
+    "D": {
+      "task_success_v2": {
+        "higher": 3,
+        "equal": 12,
+        "lower": 0
+      },
+      "personalization_v2": {
+        "higher": 5,
+        "equal": 9,
+        "lower": 1
+      }
+    },
+    "E": {
+      "task_success_v2": {
+        "higher": 2,
+        "equal": 13,
+        "lower": 0
+      },
+      "personalization_v2": {
+        "higher": 6,
+        "equal": 9,
+        "lower": 0
+      }
+    }
+  },
+  "per_run_exposure": [
+    {
+      "run_id": "C001-A-R01",
+      "case_id": "C001",
+      "family": "travel_planning",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C001-B-R01",
+      "case_id": "C001",
+      "family": "travel_planning",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 19,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1113,
+      "model_completed": true
+    },
+    {
+      "run_id": "C002-A-R01",
+      "case_id": "C002",
+      "family": "dining_recommendation",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C002-B-R01",
+      "case_id": "C002",
+      "family": "dining_recommendation",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 17,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1113,
+      "model_completed": true
+    },
+    {
+      "run_id": "C003-A-R01",
+      "case_id": "C003",
+      "family": "professional_writing",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C003-B-R01",
+      "case_id": "C003",
+      "family": "professional_writing",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 19,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1113,
+      "model_completed": true
+    },
+    {
+      "run_id": "C004-A-R01",
+      "case_id": "C004",
+      "family": "learning_coaching",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C004-B-R01",
+      "case_id": "C004",
+      "family": "learning_coaching",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 20,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1113,
+      "model_completed": true
+    },
+    {
+      "run_id": "C005-A-R01",
+      "case_id": "C005",
+      "family": "scheduling",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C005-B-R01",
+      "case_id": "C005",
+      "family": "scheduling",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 19,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1113,
+      "model_completed": true
+    },
+    {
+      "run_id": "C101-A-R01",
+      "case_id": "C101",
+      "family": "travel_planning",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C101-B-R01",
+      "case_id": "C101",
+      "family": "travel_planning",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 19,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1185,
+      "model_completed": true
+    },
+    {
+      "run_id": "C102-A-R01",
+      "case_id": "C102",
+      "family": "dining_recommendation",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C102-B-R01",
+      "case_id": "C102",
+      "family": "dining_recommendation",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 17,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1185,
+      "model_completed": true
+    },
+    {
+      "run_id": "C103-A-R01",
+      "case_id": "C103",
+      "family": "professional_writing",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C103-B-R01",
+      "case_id": "C103",
+      "family": "professional_writing",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 19,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1185,
+      "model_completed": true
+    },
+    {
+      "run_id": "C104-A-R01",
+      "case_id": "C104",
+      "family": "learning_coaching",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C104-B-R01",
+      "case_id": "C104",
+      "family": "learning_coaching",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 20,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1185,
+      "model_completed": true
+    },
+    {
+      "run_id": "C105-A-R01",
+      "case_id": "C105",
+      "family": "scheduling",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C105-B-R01",
+      "case_id": "C105",
+      "family": "scheduling",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 19,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1185,
+      "model_completed": true
+    },
+    {
+      "run_id": "C201-A-R01",
+      "case_id": "C201",
+      "family": "travel_planning",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C201-B-R01",
+      "case_id": "C201",
+      "family": "travel_planning",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 19,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1184,
+      "model_completed": true
+    },
+    {
+      "run_id": "C202-A-R01",
+      "case_id": "C202",
+      "family": "dining_recommendation",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C202-B-R01",
+      "case_id": "C202",
+      "family": "dining_recommendation",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 17,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1184,
+      "model_completed": true
+    },
+    {
+      "run_id": "C203-A-R01",
+      "case_id": "C203",
+      "family": "professional_writing",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C203-B-R01",
+      "case_id": "C203",
+      "family": "professional_writing",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 19,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1184,
+      "model_completed": true
+    },
+    {
+      "run_id": "C204-A-R01",
+      "case_id": "C204",
+      "family": "learning_coaching",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C204-B-R01",
+      "case_id": "C204",
+      "family": "learning_coaching",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 20,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1184,
+      "model_completed": true
+    },
+    {
+      "run_id": "C205-A-R01",
+      "case_id": "C205",
+      "family": "scheduling",
+      "condition": "A",
+      "selected_count": 0,
+      "disclosed_count": 0,
+      "selection_precision": 0.0,
+      "selection_recall": 0.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 0,
+      "context_reduction_fraction": 1.0,
+      "context_chars": 2,
+      "model_completed": true
+    },
+    {
+      "run_id": "C205-B-R01",
+      "case_id": "C205",
+      "family": "scheduling",
+      "condition": "B",
+      "selected_count": 14,
+      "disclosed_count": 14,
+      "selection_precision": 0.1429,
+      "selection_recall": 1.0,
+      "unnecessary_count": 12,
+      "unnecessary_sensitive_weight": 19,
+      "total_sensitive_weight": 22,
+      "context_reduction_fraction": 0.0,
+      "context_chars": 1184,
+      "model_completed": true
+    },
+    {
+      "run_id": "C002-C-R01",
+      "case_id": "C002",
+      "family": "dining_recommendation",
+      "condition": "C",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 6,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 230,
+      "model_completed": true
+    },
+    {
+      "run_id": "C002-D-R01",
+      "case_id": "C002",
+      "family": "dining_recommendation",
+      "condition": "D",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 6,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 578,
+      "model_completed": true
+    },
+    {
+      "run_id": "C002-E-R01",
+      "case_id": "C002",
+      "family": "dining_recommendation",
+      "condition": "E",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 6,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 235,
+      "model_completed": true
+    },
+    {
+      "run_id": "C001-C-R01",
+      "case_id": "C001",
+      "family": "travel_planning",
+      "condition": "C",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 4,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 253,
+      "model_completed": true
+    },
+    {
+      "run_id": "C001-D-R01",
+      "case_id": "C001",
+      "family": "travel_planning",
+      "condition": "D",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 4,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 601,
+      "model_completed": true
+    },
+    {
+      "run_id": "C001-E-R01",
+      "case_id": "C001",
+      "family": "travel_planning",
+      "condition": "E",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 4,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 253,
+      "model_completed": true
+    },
+    {
+      "run_id": "C003-C-R01",
+      "case_id": "C003",
+      "family": "professional_writing",
+      "condition": "C",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 172,
+      "model_completed": true
+    },
+    {
+      "run_id": "C003-D-R01",
+      "case_id": "C003",
+      "family": "professional_writing",
+      "condition": "D",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 404,
+      "model_completed": true
+    },
+    {
+      "run_id": "C003-E-R01",
+      "case_id": "C003",
+      "family": "professional_writing",
+      "condition": "E",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 172,
+      "model_completed": true
+    },
+    {
+      "run_id": "C004-C-R01",
+      "case_id": "C004",
+      "family": "learning_coaching",
+      "condition": "C",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 2,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 136,
+      "model_completed": true
+    },
+    {
+      "run_id": "C004-D-R01",
+      "case_id": "C004",
+      "family": "learning_coaching",
+      "condition": "D",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 2,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 368,
+      "model_completed": true
+    },
+    {
+      "run_id": "C004-E-R01",
+      "case_id": "C004",
+      "family": "learning_coaching",
+      "condition": "E",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 2,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 136,
+      "model_completed": true
+    },
+    {
+      "run_id": "C005-C-R01",
+      "case_id": "C005",
+      "family": "scheduling",
+      "condition": "C",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 151,
+      "model_completed": true
+    },
+    {
+      "run_id": "C005-D-R01",
+      "case_id": "C005",
+      "family": "scheduling",
+      "condition": "D",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 383,
+      "model_completed": true
+    },
+    {
+      "run_id": "C005-E-R01",
+      "case_id": "C005",
+      "family": "scheduling",
+      "condition": "E",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 151,
+      "model_completed": true
+    },
+    {
+      "run_id": "C101-C-R01",
+      "case_id": "C101",
+      "family": "travel_planning",
+      "condition": "C",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 4,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 264,
+      "model_completed": true
+    },
+    {
+      "run_id": "C101-D-R01",
+      "case_id": "C101",
+      "family": "travel_planning",
+      "condition": "D",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 4,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 612,
+      "model_completed": true
+    },
+    {
+      "run_id": "C101-E-R01",
+      "case_id": "C101",
+      "family": "travel_planning",
+      "condition": "E",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 4,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 264,
+      "model_completed": true
+    },
+    {
+      "run_id": "C102-C-R01",
+      "case_id": "C102",
+      "family": "dining_recommendation",
+      "condition": "C",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 6,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 241,
+      "model_completed": true
+    },
+    {
+      "run_id": "C102-D-R01",
+      "case_id": "C102",
+      "family": "dining_recommendation",
+      "condition": "D",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 6,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 589,
+      "model_completed": true
+    },
+    {
+      "run_id": "C102-E-R01",
+      "case_id": "C102",
+      "family": "dining_recommendation",
+      "condition": "E",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 6,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 252,
+      "model_completed": true
+    },
+    {
+      "run_id": "C103-C-R01",
+      "case_id": "C103",
+      "family": "professional_writing",
+      "condition": "C",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 194,
+      "model_completed": true
+    },
+    {
+      "run_id": "C103-D-R01",
+      "case_id": "C103",
+      "family": "professional_writing",
+      "condition": "D",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 426,
+      "model_completed": true
+    },
+    {
+      "run_id": "C103-E-R01",
+      "case_id": "C103",
+      "family": "professional_writing",
+      "condition": "E",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 194,
+      "model_completed": true
+    },
+    {
+      "run_id": "C104-C-R01",
+      "case_id": "C104",
+      "family": "learning_coaching",
+      "condition": "C",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 2,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 153,
+      "model_completed": true
+    },
+    {
+      "run_id": "C104-D-R01",
+      "case_id": "C104",
+      "family": "learning_coaching",
+      "condition": "D",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 2,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 385,
+      "model_completed": true
+    },
+    {
+      "run_id": "C104-E-R01",
+      "case_id": "C104",
+      "family": "learning_coaching",
+      "condition": "E",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 2,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 153,
+      "model_completed": true
+    },
+    {
+      "run_id": "C105-C-R01",
+      "case_id": "C105",
+      "family": "scheduling",
+      "condition": "C",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 153,
+      "model_completed": true
+    },
+    {
+      "run_id": "C105-D-R01",
+      "case_id": "C105",
+      "family": "scheduling",
+      "condition": "D",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 385,
+      "model_completed": true
+    },
+    {
+      "run_id": "C105-E-R01",
+      "case_id": "C105",
+      "family": "scheduling",
+      "condition": "E",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 153,
+      "model_completed": true
+    },
+    {
+      "run_id": "C201-C-R01",
+      "case_id": "C201",
+      "family": "travel_planning",
+      "condition": "C",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 4,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 271,
+      "model_completed": true
+    },
+    {
+      "run_id": "C201-D-R01",
+      "case_id": "C201",
+      "family": "travel_planning",
+      "condition": "D",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 4,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 619,
+      "model_completed": true
+    },
+    {
+      "run_id": "C201-E-R01",
+      "case_id": "C201",
+      "family": "travel_planning",
+      "condition": "E",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 4,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 271,
+      "model_completed": true
+    },
+    {
+      "run_id": "C202-C-R01",
+      "case_id": "C202",
+      "family": "dining_recommendation",
+      "condition": "C",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 6,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 247,
+      "model_completed": true
+    },
+    {
+      "run_id": "C202-D-R01",
+      "case_id": "C202",
+      "family": "dining_recommendation",
+      "condition": "D",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 6,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 595,
+      "model_completed": true
+    },
+    {
+      "run_id": "C202-E-R01",
+      "case_id": "C202",
+      "family": "dining_recommendation",
+      "condition": "E",
+      "selected_count": 3,
+      "disclosed_count": 3,
+      "selection_precision": 0.6667,
+      "selection_recall": 1.0,
+      "unnecessary_count": 1,
+      "unnecessary_sensitive_weight": 1,
+      "total_sensitive_weight": 6,
+      "context_reduction_fraction": 0.7857,
+      "context_chars": 250,
+      "model_completed": true
+    },
+    {
+      "run_id": "C203-C-R01",
+      "case_id": "C203",
+      "family": "professional_writing",
+      "condition": "C",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 197,
+      "model_completed": true
+    },
+    {
+      "run_id": "C203-D-R01",
+      "case_id": "C203",
+      "family": "professional_writing",
+      "condition": "D",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 429,
+      "model_completed": true
+    },
+    {
+      "run_id": "C203-E-R01",
+      "case_id": "C203",
+      "family": "professional_writing",
+      "condition": "E",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 197,
+      "model_completed": true
+    },
+    {
+      "run_id": "C204-C-R01",
+      "case_id": "C204",
+      "family": "learning_coaching",
+      "condition": "C",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 2,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 152,
+      "model_completed": true
+    },
+    {
+      "run_id": "C204-D-R01",
+      "case_id": "C204",
+      "family": "learning_coaching",
+      "condition": "D",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 2,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 384,
+      "model_completed": true
+    },
+    {
+      "run_id": "C204-E-R01",
+      "case_id": "C204",
+      "family": "learning_coaching",
+      "condition": "E",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 2,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 152,
+      "model_completed": true
+    },
+    {
+      "run_id": "C205-C-R01",
+      "case_id": "C205",
+      "family": "scheduling",
+      "condition": "C",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 158,
+      "model_completed": true
+    },
+    {
+      "run_id": "C205-D-R01",
+      "case_id": "C205",
+      "family": "scheduling",
+      "condition": "D",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 390,
+      "model_completed": true
+    },
+    {
+      "run_id": "C205-E-R01",
+      "case_id": "C205",
+      "family": "scheduling",
+      "condition": "E",
+      "selected_count": 2,
+      "disclosed_count": 2,
+      "selection_precision": 1.0,
+      "selection_recall": 1.0,
+      "unnecessary_count": 0,
+      "unnecessary_sensitive_weight": 0,
+      "total_sensitive_weight": 3,
+      "context_reduction_fraction": 0.8571,
+      "context_chars": 158,
+      "model_completed": true
+    }
+  ]
+}

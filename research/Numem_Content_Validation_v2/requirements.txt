@@ -1,0 +1,5 @@
+# Offline workflow verification
+ipywidgets==8.1.9
+ipython>=8
+# Optional Word report rebuild
+python-docx>=1.1

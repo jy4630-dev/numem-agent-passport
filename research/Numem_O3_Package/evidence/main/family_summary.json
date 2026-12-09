@@ -1,0 +1,162 @@
+{
+  "dining_recommendation": {
+    "A": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 0,
+      "T2_P2_count": 0
+    },
+    "B": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 2,
+      "T2_P2_count": 0
+    },
+    "C": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 2,
+      "T2_P2_count": 0
+    },
+    "D": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 1.6666666666666667,
+      "T2_P2_count": 0
+    },
+    "E": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 2,
+      "T2_P2_count": 0
+    }
+  },
+  "learning_coaching": {
+    "A": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 0,
+      "T2_P2_count": 0
+    },
+    "B": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 1.6666666666666667,
+      "T2_P2_count": 0
+    },
+    "C": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 1.6666666666666667,
+      "T2_P2_count": 0
+    },
+    "D": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 2,
+      "T2_P2_count": 0
+    },
+    "E": {
+      "n": 3,
+      "T_mean": 1.3333333333333333,
+      "P_mean": 2,
+      "T2_P2_count": 1
+    }
+  },
+  "professional_writing": {
+    "A": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 0.3333333333333333,
+      "T2_P2_count": 0
+    },
+    "B": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 1.6666666666666667,
+      "T2_P2_count": 0
+    },
+    "C": {
+      "n": 3,
+      "T_mean": 1.3333333333333333,
+      "P_mean": 1.6666666666666667,
+      "T2_P2_count": 1
+    },
+    "D": {
+      "n": 3,
+      "T_mean": 1.6666666666666667,
+      "P_mean": 2,
+      "T2_P2_count": 2
+    },
+    "E": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 2,
+      "T2_P2_count": 0
+    }
+  },
+  "scheduling": {
+    "A": {
+      "n": 3,
+      "T_mean": 2,
+      "P_mean": 0,
+      "T2_P2_count": 0
+    },
+    "B": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 1,
+      "T2_P2_count": 0
+    },
+    "C": {
+      "n": 3,
+      "T_mean": 1.6666666666666667,
+      "P_mean": 1.6666666666666667,
+      "T2_P2_count": 2
+    },
+    "D": {
+      "n": 3,
+      "T_mean": 1.3333333333333333,
+      "P_mean": 1.6666666666666667,
+      "T2_P2_count": 1
+    },
+    "E": {
+      "n": 3,
+      "T_mean": 1.3333333333333333,
+      "P_mean": 2,
+      "T2_P2_count": 1
+    }
+  },
+  "travel_planning": {
+    "A": {
+      "n": 3,
+      "T_mean": 1.3333333333333333,
+      "P_mean": 0,
+      "T2_P2_count": 0
+    },
+    "B": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 1.6666666666666667,
+      "T2_P2_count": 0
+    },
+    "C": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 2,
+      "T2_P2_count": 0
+    },
+    "D": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 2,
+      "T2_P2_count": 0
+    },
+    "E": {
+      "n": 3,
+      "T_mean": 1,
+      "P_mean": 2,
+      "T2_P2_count": 0
+    }
+  }
+}

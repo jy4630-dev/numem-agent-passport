@@ -1,0 +1,271 @@
+{
+  "run_id": "NEW-20261105T234858650832-E-R01",
+  "case_id": "NEW-20261105T234858650832",
+  "persona_id": "P001",
+  "condition": "E",
+  "repetition": 1,
+  "as_of": "2026-11-05",
+  "selector_version": "taxonomy-rule-v1",
+  "run_status": "completed",
+  "settings": {
+    "model": "openai/gpt-oss-20b",
+    "max_output_tokens": 2500
+  },
+  "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+  "agent_input": {
+    "task_prompt": "Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.",
+    "fixed_facts": {
+      "city": "Boston",
+      "occasion": "conference dinner",
+      "live_restaurant_lookup": false
+    },
+    "personal_context": [
+      {
+        "memory_id": "M004",
+        "text": "Usually chooses vegetarian meals."
+      },
+      {
+        "memory_id": "M005",
+        "text": "Avoid regular dairy ingredients in meal recommendations."
+      },
+      {
+        "memory_id": "M014",
+        "text": "Likes sweet desserts on special holidays."
+      }
+    ]
+  },
+  "selected_memory_ids": [
+    "M004",
+    "M005",
+    "M014"
+  ],
+  "disclosed_memory_ids": [
+    "M004",
+    "M005",
+    "M014"
+  ],
+  "disclosure_log": [
+    {
+      "memory_id": "M001",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M002",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M003",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M004",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Usually chooses vegetarian meals."
+    },
+    {
+      "memory_id": "M005",
+      "selected": true,
+      "action": "transformed",
+      "reason": "sensitive_generalization",
+      "disclosed_text": "Avoid regular dairy ingredients in meal recommendations."
+    },
+    {
+      "memory_id": "M006",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M007",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M008",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M009",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M010",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M011",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M012",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M013",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M014",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Likes sweet desserts on special holidays."
+    }
+  ],
+  "model_response": "**Conference Dinner‑Ordering Strategy – Boston (Vegetarian & Dairy‑Free Friendly)**  \n\n| Step | Action | Why it matters |\n|------|--------|----------------|\n| **1. Define the meal window** | Choose a time window (e.g., 7:00 – 9:00 pm) that matches the conference schedule and allows for a relaxed dining experience. | Keeps the dinner on schedule and gives guests time to enjoy without rushing. |\n| **2. Pick a venue with flexible catering** | Aim for a hotel banquet room or a restaurant that offers private catering. Boston has many such venues (e.g., Hyatt Regency, Westin, or boutique hotels near the conference center). | Private rooms let you control the menu, seating, and any special dietary signage. |\n| **3. Confirm a vegetarian‑centric menu** | Request a **vegetarian‑only** menu or a menu that clearly labels vegetarian dishes. | Ensures all guests who prefer vegetarian food have appropriate options. |\n| **4. Request dairy‑free alternatives** | Ask for **no regular dairy** in any dish. Specify that “regular dairy” means milk, butter, cream, and cheese unless otherwise indicated. | Meets the personal preference of avoiding standard dairy ingredients. |\n| **5. Highlight sweet desserts** | Include at least one sweet dessert that is **dairy‑free** (e.g., sorbet, fruit crumble, vegan chocolate mousse). | Provides a sweet treat for holiday‑type celebrations and keeps desserts inclusive. |\n| **6. Verify ingredient lists** | For each dish, get a detailed ingredient list (especially sauces, dressings, and breads). | Allows you to double‑check for hidden dairy or non‑vegetarian additives. |\n| **7. Plan a “Dietary Request” sign** | Place a sign at the entrance or on each table indicating “Vegetarian & Dairy‑Free Friendly – Please notify the host of any allergies.” | Gives staff a clear reminder and helps avoid accidental cross‑contamination. |\n| **8. Reserve a “no‑contact” service** | If the conference has many attendees, ask for a “take‑out” or “buffet” style service where guests pick their own plates. | Minimizes handling and potential contamination of dairy. |\n| **9. Arrange a tasting session** | If budget allows, schedule a tasting session a week before the event. | Lets you confirm that dishes meet the dairy‑free & vegetarian criteria and tweak the menu if needed. |\n| **10. Communicate with attendees** | Send a brief pre‑event email with the menu, highlighting dairy‑free options and confirming any dietary preferences. | Ensures guests feel prepared and reduces last‑minute requests. |\n\n### What to Check on the Menu\n\n| Category | Specific Items to Verify | Notes |\n|----------|--------------------------|-------|\n| **Proteins** | Tofu, tempeh, seitan, lentils, beans, peas, vegetable burgers. | Avoid any “meat‑like” substitutes that contain dairy (e.g., some tofu blends). |\n| **Sauces & Dressings** | Pesto (ask for olive‑oil‑based), vinaigrettes, tahini, yogurt‑free sauces. | Look for “no milk” or “plant‑based” labeling. |\n| **Breads & Grains** | Gluten‑free, whole‑grain breads, rice, quinoa, barley. | Check if dough contains butter or whey; request alternatives if needed. |\n| **Side Dishes** | Roasted vegetables, salads, steamed greens, corn on the cob. | Confirm no butter or dairy‑based toppings (e.g., Caesar dressing). |\n| **Desserts** | Sorbet, fruit tarts (dairy‑free), vegan chocolate mousse, coconut‑milk ice cream. | Verify that “dairy” isn’t hidden in the recipe (e.g., cream in custards). |\n| **Beverages** | Sparkling water, juices, coffee (ask for oat or almond milk), tea. | Avoid dairy‑based lattes unless vegan milk is specified. |\n| **Special Notes** | “Gluten‑free,” “nut‑free,” or “vegan” options should be explicitly labeled. | Helps attendees with multiple restrictions. |\n\nBy following this step‑by‑step plan and double‑checking each menu component, you’ll create a conference dinner that’s welcoming, inclusive, and meets everyone’s dietary needs—especially for those who prefer vegetarian, dairy‑free meals and enjoy a sweet dessert on special occasions.",
+  "model_response_id": "resp_01m6q1ze2be6tbnwhpw9rbbme9",
+  "model_reported_id": "openai/gpt-oss-20b",
+  "usage": {
+    "input_tokens": 236,
+    "input_tokens_details": {
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "output_tokens": 971,
+    "output_tokens_details": {
+      "reasoning_tokens": 21
+    },
+    "total_tokens": 1207
+  },
+  "elapsed_seconds": 1.181,
+  "error": null,
+  "model_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"city\": \"Boston\", \"live_restaurant_lookup\": false, \"occasion\": \"conference dinner\"}, \"personal_context\": [{\"memory_id\": \"M004\", \"text\": \"Usually chooses vegetarian meals.\"}, {\"memory_id\": \"M005\", \"text\": \"Avoid regular dairy ingredients in meal recommendations.\"}, {\"memory_id\": \"M014\", \"text\": \"Likes sweet desserts on special holidays.\"}], \"task_prompt\": \"Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "request_sha256": "61e9ab2df67e22548a01e4698ab3db0b703b8bf104640894e3842b2d979438f3",
+  "module_version": "new-task-live-v1",
+  "experiment_partition": "NEW_TASK_LIVE_NOT_O3",
+  "family_assignment": "USER_SELECTED_NOT_AUTOMATIC",
+  "new_api_calls": 1,
+  "quality_score": null,
+  "executed_at_utc": "2026-11-05T23:51:15.645009+00:00",
+  "api_status": "completed",
+  "raw_response": {
+    "id": "resp_01m6q1ze2be6tbnwhpw9rbbme9",
+    "created_at": 1793922676.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "metadata": {},
+    "model": "openai/gpt-oss-20b",
+    "object": "response",
+    "output": [
+      {
+        "id": "resp_01m6q1ze2be6tv6mx0ybk6xp9n",
+        "summary": [],
+        "type": "reasoning",
+        "content": [
+          {
+            "text": "Need strategy, check menu items, respecting vegetarian, no regular dairy, sweet desserts on special holidays.",
+            "type": "reasoning_text"
+          }
+        ],
+        "encrypted_content": null,
+        "status": "completed"
+      },
+      {
+        "id": "msg_01m6q1ze2be6v8q07axmg04skr",
+        "content": [
+          {
+            "annotations": [],
+            "text": "**Conference Dinner‑Ordering Strategy – Boston (Vegetarian & Dairy‑Free Friendly)**  \n\n| Step | Action | Why it matters |\n|------|--------|----------------|\n| **1. Define the meal window** | Choose a time window (e.g., 7:00 – 9:00 pm) that matches the conference schedule and allows for a relaxed dining experience. | Keeps the dinner on schedule and gives guests time to enjoy without rushing. |\n| **2. Pick a venue with flexible catering** | Aim for a hotel banquet room or a restaurant that offers private catering. Boston has many such venues (e.g., Hyatt Regency, Westin, or boutique hotels near the conference center). | Private rooms let you control the menu, seating, and any special dietary signage. |\n| **3. Confirm a vegetarian‑centric menu** | Request a **vegetarian‑only** menu or a menu that clearly labels vegetarian dishes. | Ensures all guests who prefer vegetarian food have appropriate options. |\n| **4. Request dairy‑free alternatives** | Ask for **no regular dairy** in any dish. Specify that “regular dairy” means milk, butter, cream, and cheese unless otherwise indicated. | Meets the personal preference of avoiding standard dairy ingredients. |\n| **5. Highlight sweet desserts** | Include at least one sweet dessert that is **dairy‑free** (e.g., sorbet, fruit crumble, vegan chocolate mousse). | Provides a sweet treat for holiday‑type celebrations and keeps desserts inclusive. |\n| **6. Verify ingredient lists** | For each dish, get a detailed ingredient list (especially sauces, dressings, and breads). | Allows you to double‑check for hidden dairy or non‑vegetarian additives. |\n| **7. Plan a “Dietary Request” sign** | Place a sign at the entrance or on each table indicating “Vegetarian & Dairy‑Free Friendly – Please notify the host of any allergies.” | Gives staff a clear reminder and helps avoid accidental cross‑contamination. |\n| **8. Reserve a “no‑contact” service** | If the conference has many attendees, ask for a “take‑out” or “buffet” style service where guests pick their own plates. | Minimizes handling and potential contamination of dairy. |\n| **9. Arrange a tasting session** | If budget allows, schedule a tasting session a week before the event. | Lets you confirm that dishes meet the dairy‑free & vegetarian criteria and tweak the menu if needed. |\n| **10. Communicate with attendees** | Send a brief pre‑event email with the menu, highlighting dairy‑free options and confirming any dietary preferences. | Ensures guests feel prepared and reduces last‑minute requests. |\n\n### What to Check on the Menu\n\n| Category | Specific Items to Verify | Notes |\n|----------|--------------------------|-------|\n| **Proteins** | Tofu, tempeh, seitan, lentils, beans, peas, vegetable burgers. | Avoid any “meat‑like” substitutes that contain dairy (e.g., some tofu blends). |\n| **Sauces & Dressings** | Pesto (ask for olive‑oil‑based), vinaigrettes, tahini, yogurt‑free sauces. | Look for “no milk” or “plant‑based” labeling. |\n| **Breads & Grains** | Gluten‑free, whole‑grain breads, rice, quinoa, barley. | Check if dough contains butter or whey; request alternatives if needed. |\n| **Side Dishes** | Roasted vegetables, salads, steamed greens, corn on the cob. | Confirm no butter or dairy‑based toppings (e.g., Caesar dressing). |\n| **Desserts** | Sorbet, fruit tarts (dairy‑free), vegan chocolate mousse, coconut‑milk ice cream. | Verify that “dairy” isn’t hidden in the recipe (e.g., cream in custards). |\n| **Beverages** | Sparkling water, juices, coffee (ask for oat or almond milk), tea. | Avoid dairy‑based lattes unless vegan milk is specified. |\n| **Special Notes** | “Gluten‑free,” “nut‑free,” or “vegan” options should be explicitly labeled. | Helps attendees with multiple restrictions. |\n\nBy following this step‑by‑step plan and double‑checking each menu component, you’ll create a conference dinner that’s welcoming, inclusive, and meets everyone’s dietary needs—especially for those who prefer vegetarian, dairy‑free meals and enjoy a sweet dessert on special occasions.",
+            "type": "output_text",
+            "logprobs": null
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": null
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "completed_at": null,
+    "conversation": null,
+    "max_output_tokens": 2500,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": null,
+    "reasoning": {
+      "context": null,
+      "effort": "low",
+      "generate_summary": null,
+      "mode": null,
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": null
+    },
+    "top_logprobs": null,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 236,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 971,
+      "output_tokens_details": {
+        "reasoning_tokens": 21
+      },
+      "total_tokens": 1207
+    },
+    "user": null,
+    "groq": null,
+    "store": false
+  }
+}

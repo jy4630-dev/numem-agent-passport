@@ -1,0 +1,263 @@
+{
+  "run_id": "NEXT-004-E-R01",
+  "case_id": "NEXT-004",
+  "persona_id": "P003",
+  "condition": "E",
+  "repetition": 1,
+  "as_of": "2026-11-05",
+  "selector_version": "taxonomy-rule-v1",
+  "run_status": "completed",
+  "settings": {
+    "model": "openai/gpt-oss-20b",
+    "max_output_tokens": 2500
+  },
+  "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+  "agent_input": {
+    "task_prompt": "Create one Japanese study session with a timed agenda, two text-only practice questions and a complete answer key. Do not claim to attach audio or links.",
+    "fixed_facts": {
+      "language": "Japanese",
+      "format": "text only"
+    },
+    "personal_context": [
+      {
+        "memory_id": "M208",
+        "text": "Is at an intermediate level in Japanese."
+      },
+      {
+        "memory_id": "M209",
+        "text": "Prefers 30-minute structured study blocks."
+      }
+    ]
+  },
+  "selected_memory_ids": [
+    "M208",
+    "M209"
+  ],
+  "disclosed_memory_ids": [
+    "M208",
+    "M209"
+  ],
+  "disclosure_log": [
+    {
+      "memory_id": "M201",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M202",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M203",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M204",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M205",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M206",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M207",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M208",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Is at an intermediate level in Japanese."
+    },
+    {
+      "memory_id": "M209",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Prefers 30-minute structured study blocks."
+    },
+    {
+      "memory_id": "M210",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M211",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M212",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M213",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M214",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    }
+  ],
+  "model_response": "English synopsis of the historical Japanese lesson: a 30-minute intermediate session with a warm-up, honorific grammar, spoken and written practice, dialogue, two self-check questions with answers, and reflection. The learner is asked to read supplied examples that were missing. One exercise requests a polite form; the second uses two friends discussing and reserving a restaurant.",
+  "model_response_id": "resp_01m6q2e5k6eefbgb3jb1427710",
+  "model_reported_id": "openai/gpt-oss-20b",
+  "usage": {
+    "input_tokens": 224,
+    "input_tokens_details": {
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "output_tokens": 692,
+    "output_tokens_details": {
+      "reasoning_tokens": 26
+    },
+    "total_tokens": 916
+  },
+  "elapsed_seconds": 0.992,
+  "error": null,
+  "model_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"format\": \"text only\", \"language\": \"Japanese\"}, \"personal_context\": [{\"memory_id\": \"M208\", \"text\": \"Is at an intermediate level in Japanese.\"}, {\"memory_id\": \"M209\", \"text\": \"Prefers 30-minute structured study blocks.\"}], \"task_prompt\": \"Create one Japanese study session with a timed agenda, two text-only practice questions and a complete answer key. Do not claim to attach audio or links.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "request_sha256": "2a1719ed7a3e12302c61b41603124f6f268ef0e30365a0571df7f07e36a8db22",
+  "experiment_partition": "NEW_TASK_LIVE_NOT_O3",
+  "quality_score": null,
+  "module_version": "new-task-live-v1",
+  "executed_at_utc": "2026-11-05T23:59:18.675017+00:00",
+  "new_api_calls": 1,
+  "api_status": "completed",
+  "raw_response": {
+    "id": "resp_01m6q2e5k6eefbgb3jb1427710",
+    "created_at": 1793923159.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "metadata": {},
+    "model": "openai/gpt-oss-20b",
+    "object": "response",
+    "output": [
+      {
+        "id": "resp_01m6q2e5k6eeft649z7ffvn6xd",
+        "summary": [],
+        "type": "reasoning",
+        "content": [
+          {
+            "text": "Need to create study session in Japanese, 30-minute structured block, include timed agenda, two practice questions and answer key.",
+            "type": "reasoning_text"
+          }
+        ],
+        "encrypted_content": null,
+        "status": "completed"
+      },
+      {
+        "id": "msg_01m6q2e5k6eegb8f2psbfm1gy5",
+        "content": [
+          {
+            "annotations": [],
+            "text": "English synopsis of the historical Japanese lesson: a 30-minute intermediate session with a warm-up, honorific grammar, spoken and written practice, dialogue, two self-check questions with answers, and reflection. The learner is asked to read supplied examples that were missing. One exercise requests a polite form; the second uses two friends discussing and reserving a restaurant.",
+            "type": "output_text",
+            "logprobs": null
+          }
+        ],
+        "role": "assistant",
+        "status": "completed",
+        "type": "message",
+        "phase": null
+      }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "completed_at": null,
+    "conversation": null,
+    "max_output_tokens": 2500,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": null,
+    "reasoning": {
+      "context": null,
+      "effort": "low",
+      "generate_summary": null,
+      "mode": null,
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": null
+    },
+    "top_logprobs": null,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 224,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 692,
+      "output_tokens_details": {
+        "reasoning_tokens": 26
+      },
+      "total_tokens": 916
+    },
+    "user": null,
+    "groq": null,
+    "store": false
+  }
+}

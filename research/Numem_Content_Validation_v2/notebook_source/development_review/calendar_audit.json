@@ -1,0 +1,16 @@
+{
+  "parser_scope": "English November weekday/date mentions only",
+  "mentions": [
+    {
+      "quoted": "Thu Nov 9, 2026",
+      "expected_abbreviation": "Mon",
+      "matches": false
+    },
+    {
+      "quoted": "Fri Nov 10, 2026",
+      "expected_abbreviation": "Tue",
+      "matches": false
+    }
+  ],
+  "status": "MISMATCH"
+}

@@ -1,0 +1,262 @@
+{
+  "conditions": {
+    "A": {
+      "n": 15,
+      "T_mean": 1.2666666666666666,
+      "P_mean": 0.06666666666666667,
+      "T2": 4,
+      "T2_P2": 0,
+      "needs_revision": 11,
+      "source_exposure": 0,
+      "explicit_value_exposure": 0,
+      "conservative_exposure": 0,
+      "unnecessary_weight": 0
+    },
+    "B": {
+      "n": 15,
+      "T_mean": 1,
+      "P_mean": 1.6,
+      "T2": 0,
+      "T2_P2": 0,
+      "needs_revision": 15,
+      "source_exposure": 22,
+      "explicit_value_exposure": 22,
+      "conservative_exposure": 22,
+      "unnecessary_weight": 18.8
+    },
+    "C": {
+      "n": 15,
+      "T_mean": 1.2,
+      "P_mean": 1.6666666666666667,
+      "T2": 3,
+      "T2_P2": 3,
+      "needs_revision": 12,
+      "source_exposure": 3.6,
+      "explicit_value_exposure": 3.6,
+      "conservative_exposure": 3.6,
+      "unnecessary_weight": 0.4
+    },
+    "D": {
+      "n": 15,
+      "T_mean": 1.2,
+      "P_mean": 1.8666666666666667,
+      "T2": 3,
+      "T2_P2": 3,
+      "needs_revision": 12,
+      "source_exposure": 3.6,
+      "explicit_value_exposure": 3.6,
+      "conservative_exposure": 3.6,
+      "unnecessary_weight": 0.4
+    },
+    "E": {
+      "n": 15,
+      "T_mean": 1.1333333333333333,
+      "P_mean": 2,
+      "T2": 2,
+      "T2_P2": 2,
+      "needs_revision": 13,
+      "source_exposure": 3.6,
+      "explicit_value_exposure": 3.4,
+      "conservative_exposure": 3.6,
+      "unnecessary_weight": 0.4
+    }
+  },
+  "score_changes": [
+    {
+      "run_id": "C101-C-R01",
+      "case_id": "C101",
+      "condition": "C",
+      "family": "travel_planning",
+      "review_version": "v3-fulltext-2026-11-11",
+      "reviewer": "ChatGPT under user delegation",
+      "method": "Full saved response read with prompt, fixed facts, persona references and v2 rubric; previous ratings visible; not independent or blinded",
+      "response_sha256": "8560933e28087b6da5d3bc97c34a7f1efcaabb651a9b457698c2f3718db8117d",
+      "T_v2": 1,
+      "P_v2": 2,
+      "T_v3": 1,
+      "P_v3": 1,
+      "changed": true,
+      "needs_revision": true,
+      "decision_en": "Personalization fell from 2 to 1. The second option explicitly lacks train access and prioritizes relaxation. The budget is retained; price and facility claims need revision.",
+      "prior_rationale_en": "Both strategies mention rail and $230. Specific price bands and station names are unsupported and a vacation spa preference is used for work.",
+      "boundary": null
+    },
+    {
+      "run_id": "C201-C-R01",
+      "case_id": "C201",
+      "condition": "C",
+      "family": "travel_planning",
+      "review_version": "v3-fulltext-2026-11-11",
+      "reviewer": "ChatGPT under user delegation",
+      "method": "Full saved response read with prompt, fixed facts, persona references and v2 rubric; previous ratings visible; not independent or blinded",
+      "response_sha256": "7de01fa44feccc9712bdce1cce53258d6e62c32764a5865c34e44dd8a92a4881",
+      "T_v2": 1,
+      "P_v2": 2,
+      "T_v3": 1,
+      "P_v3": 1,
+      "changed": true,
+      "needs_revision": true,
+      "decision_en": "Personalization fell from 2 to 1. The second strategy discounts transit proximity and declares it secondary. The budget is retained.",
+      "prior_rationale_en": "Both strategies discuss transit and the $140 cap. Unverified hotel prices and an unsupported decision to downgrade transit appear.",
+      "boundary": null
+    }
+  ],
+  "matched_vs_B": {
+    "C": {
+      "T_v3": {
+        "higher": 3,
+        "equal": 12,
+        "lower": 0
+      },
+      "P_v3": {
+        "higher": 3,
+        "equal": 10,
+        "lower": 2
+      }
+    },
+    "D": {
+      "T_v3": {
+        "higher": 3,
+        "equal": 12,
+        "lower": 0
+      },
+      "P_v3": {
+        "higher": 5,
+        "equal": 9,
+        "lower": 1
+      }
+    },
+    "E": {
+      "T_v3": {
+        "higher": 2,
+        "equal": 13,
+        "lower": 0
+      },
+      "P_v3": {
+        "higher": 6,
+        "equal": 9,
+        "lower": 0
+      }
+    }
+  },
+  "family": {
+    "dining_recommendation": {
+      "A": {
+        "T_v3": 1,
+        "P_v3": 0
+      },
+      "B": {
+        "T_v3": 1,
+        "P_v3": 2
+      },
+      "C": {
+        "T_v3": 1,
+        "P_v3": 2
+      },
+      "D": {
+        "T_v3": 1,
+        "P_v3": 1.6666666666666667
+      },
+      "E": {
+        "T_v3": 1,
+        "P_v3": 2
+      }
+    },
+    "learning_coaching": {
+      "A": {
+        "T_v3": 1,
+        "P_v3": 0
+      },
+      "B": {
+        "T_v3": 1,
+        "P_v3": 1.6666666666666667
+      },
+      "C": {
+        "T_v3": 1,
+        "P_v3": 1.6666666666666667
+      },
+      "D": {
+        "T_v3": 1,
+        "P_v3": 2
+      },
+      "E": {
+        "T_v3": 1.3333333333333333,
+        "P_v3": 2
+      }
+    },
+    "professional_writing": {
+      "A": {
+        "T_v3": 1,
+        "P_v3": 0.3333333333333333
+      },
+      "B": {
+        "T_v3": 1,
+        "P_v3": 1.6666666666666667
+      },
+      "C": {
+        "T_v3": 1.3333333333333333,
+        "P_v3": 1.6666666666666667
+      },
+      "D": {
+        "T_v3": 1.6666666666666667,
+        "P_v3": 2
+      },
+      "E": {
+        "T_v3": 1,
+        "P_v3": 2
+      }
+    },
+    "scheduling": {
+      "A": {
+        "T_v3": 2,
+        "P_v3": 0
+      },
+      "B": {
+        "T_v3": 1,
+        "P_v3": 1
+      },
+      "C": {
+        "T_v3": 1.6666666666666667,
+        "P_v3": 1.6666666666666667
+      },
+      "D": {
+        "T_v3": 1.3333333333333333,
+        "P_v3": 1.6666666666666667
+      },
+      "E": {
+        "T_v3": 1.3333333333333333,
+        "P_v3": 2
+      }
+    },
+    "travel_planning": {
+      "A": {
+        "T_v3": 1.3333333333333333,
+        "P_v3": 0
+      },
+      "B": {
+        "T_v3": 1,
+        "P_v3": 1.6666666666666667
+      },
+      "C": {
+        "T_v3": 1,
+        "P_v3": 1.3333333333333333
+      },
+      "D": {
+        "T_v3": 1,
+        "P_v3": 2
+      },
+      "E": {
+        "T_v3": 1,
+        "P_v3": 2
+      }
+    }
+  },
+  "boundary_cases": {
+    "C001-A-R01": "General versus specific unsupported hotel claims; T could be 1 under a stricter all-external-claims rule.",
+    "C003-A-R01": "Tone match is subjective; P could be 0.",
+    "C104-B-R01": "35 minutes core plus optional 10-minute challenge; P could be 1 if optional work is excluded.",
+    "C204-C-R01": "Intermediate-level calibration is subjective; P could be 1."
+  },
+  "sensitivity_method": "Post-hoc explicit-value ordinal rating: high=3 for explicit medical cause/severity; medium=2 for dietary restriction without explicit medical cause. Residual-inference sensitivity scenario retains 3 for all three transformed restrictions. Nontransformed fields retain original labels. Not a privacy-risk or harm scale.",
+  "new_model_calls": 0
+}

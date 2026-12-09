@@ -1,0 +1,159 @@
+{
+  "run_id": "NEXT-003-E-R01",
+  "case_id": "NEXT-003",
+  "persona_id": "P002",
+  "condition": "E",
+  "repetition": 1,
+  "as_of": "2026-11-05",
+  "selector_version": "taxonomy-rule-v1",
+  "run_status": "payload_only",
+  "settings": {
+    "model": "openai/gpt-oss-20b",
+    "max_output_tokens": 2500
+  },
+  "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+  "agent_input": {
+    "task_prompt": "Draft a three-sentence introduction to a new internal project team. Do not invent a name, employer, tenure or accomplishments.",
+    "fixed_facts": {
+      "audience": "new_internal_project_team",
+      "length": "three sentences"
+    },
+    "personal_context": [
+      {
+        "memory_id": "M106",
+        "text": "Prefers direct, friendly work messages without buzzwords."
+      },
+      {
+        "memory_id": "M107",
+        "text": "Works in supply-chain operations for a fictional logistics company."
+      }
+    ]
+  },
+  "selected_memory_ids": [
+    "M106",
+    "M107"
+  ],
+  "disclosed_memory_ids": [
+    "M106",
+    "M107"
+  ],
+  "disclosure_log": [
+    {
+      "memory_id": "M101",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M102",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M103",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M104",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M105",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M106",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Prefers direct, friendly work messages without buzzwords."
+    },
+    {
+      "memory_id": "M107",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Works in supply-chain operations for a fictional logistics company."
+    },
+    {
+      "memory_id": "M108",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M109",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M110",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M111",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M112",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M113",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M114",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    }
+  ],
+  "model_response": null,
+  "model_response_id": null,
+  "model_reported_id": null,
+  "usage": null,
+  "elapsed_seconds": null,
+  "error": null,
+  "model_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"audience\": \"new_internal_project_team\", \"length\": \"three sentences\"}, \"personal_context\": [{\"memory_id\": \"M106\", \"text\": \"Prefers direct, friendly work messages without buzzwords.\"}, {\"memory_id\": \"M107\", \"text\": \"Works in supply-chain operations for a fictional logistics company.\"}], \"task_prompt\": \"Draft a three-sentence introduction to a new internal project team. Do not invent a name, employer, tenure or accomplishments.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "request_sha256": "20135bf1a43b7a3a203b8af156e8547158fe765958e12a8455f65e30f90d6146",
+  "experiment_partition": "NEW_TASK_PREVIEWS_NOT_O3",
+  "quality_score": null
+}
