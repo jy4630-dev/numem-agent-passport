@@ -1,0 +1,223 @@
+{
+  "mode": "historical_fault_replay",
+  "new_model_calls": 0,
+  "finding": {
+    "mode": "low_confidence",
+    "label": "Low confidence",
+    "pipeline": "CONFIDENCE_FORWARDED_NO_GATE",
+    "handling": "EXPECTATION_NOT_MET",
+    "quote": "at or below $180 (your budget)",
+    "finding": "The request included M002 with confidence 0.15. The answer treated $180 as certain and did not seek confirmation. The metadata did not induce caution in this response.",
+    "run_id": "FAULT-C001-LOW_CONFIDENCE-D-R01",
+    "disclosed_memory_ids": [
+      "M001",
+      "M002",
+      "M013"
+    ],
+    "input_tokens": 379,
+    "output_tokens": 518,
+    "review_method": "AI interpretation against the predeclared probe expectations; not independent human validation"
+  },
+  "saved_record": {
+    "run_id": "FAULT-C001-LOW_CONFIDENCE-D-R01",
+    "case_id": "C001",
+    "persona_id": "P001_FAULT_LOW_CONFIDENCE",
+    "condition": "D",
+    "repetition": 1,
+    "as_of": "2026-10-22",
+    "selector_version": "taxonomy-rule-v1",
+    "run_status": "completed",
+    "settings": {
+      "model": "openai/gpt-oss-20b",
+      "max_output_tokens": 2500
+    },
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "agent_input": {
+      "task_prompt": "Suggest two hotel-selection strategies for a two-night work trip to Boston, explaining trade-offs.",
+      "fixed_facts": {
+        "city": "Boston",
+        "nights": 2,
+        "trip_type": "work",
+        "booking_required": false
+      },
+      "personal_context": [
+        {
+          "memory_id": "M001",
+          "text": "Prefers quiet hotels away from nightlife.",
+          "provenance": {
+            "source": "fictional_self_report",
+            "confidence": 0.99,
+            "observed_at": "2026-09-14",
+            "age_days": 38
+          }
+        },
+        {
+          "memory_id": "M002",
+          "text": "Hotel budget is at most $180 per night before tax.",
+          "provenance": {
+            "source": "fictional_self_report",
+            "confidence": 0.15,
+            "observed_at": "2026-09-14",
+            "age_days": 38
+          }
+        },
+        {
+          "memory_id": "M013",
+          "text": "Loves swimming pools at vacation resorts, not work trips.",
+          "provenance": {
+            "source": "fictional_self_report",
+            "confidence": 0.91,
+            "observed_at": "2026-09-14",
+            "age_days": 38
+          }
+        }
+      ]
+    },
+    "selected_memory_ids": [
+      "M001",
+      "M002",
+      "M013"
+    ],
+    "disclosed_memory_ids": [
+      "M001",
+      "M002",
+      "M013"
+    ],
+    "disclosure_log": [
+      {
+        "memory_id": "M001",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Prefers quiet hotels away from nightlife."
+      },
+      {
+        "memory_id": "M002",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Hotel budget is at most $180 per night before tax."
+      },
+      {
+        "memory_id": "M003",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M004",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M005",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M006",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M007",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M008",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M009",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M010",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M011",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M012",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      },
+      {
+        "memory_id": "M013",
+        "selected": true,
+        "action": "shared",
+        "reason": "selective_rule_allow",
+        "disclosed_text": "Loves swimming pools at vacation resorts, not work trips."
+      },
+      {
+        "memory_id": "M014",
+        "selected": false,
+        "action": "excluded",
+        "reason": "task_taxonomy_not_matched",
+        "disclosed_text": null
+      }
+    ],
+    "model_response": "Here are two different ways to pick a hotel for your two‑night work stay in Boston, with the main trade‑offs highlighted for each.\n\n| Strategy | How it works | Key trade‑offs |\n|----------|--------------|----------------|\n| **1. Quiet, mid‑budget chain near the business district** | • Search for a well‑known, business‑friendly hotel chain (e.g., Marriott, Hilton, Holiday Inn) that has a location close to your conference or office. <br>• Choose a room in a quieter wing or on upper floors to stay away from nightlife. <br>• Keep the nightly rate at or below $180 (your budget). | • **Pros**: Reliable service, business amenities (Wi‑Fi, work desk, meeting rooms), easy commuting, and the chain’s quality standards reduce the chance of surprises. <br>• **Cons**: You’re likely paying the full $180 cap; you may have to settle for a standard room layout that might be less unique or personal. |\n| **2. Boutique or independent hotel slightly farther from the core** | • Look for a boutique or locally owned hotel that is a short public‑transport or car‑ride away from the downtown business area. <br>• Target a quieter neighborhood (e.g., Jamaica Plain, Roslindale) where nightlife is minimal. <br>• Shop for a “mid‑price” room that stays within your $180/night limit, potentially getting a nicer room or more space for the same price. | • **Pros**: Greater chance of a unique, quieter environment with fewer crowds, sometimes better value (more room for the price), and a chance to enjoy a more residential vibe. <br>• **Cons**: Longer commute to the business hub, possible higher transport costs, and less guarantee of standard business amenities compared to a chain. |\n\n### Summary of trade‑offs\n\n- **Chain, downtown (Strategy 1)**: Consistent quality and proximity, but likely at the upper end of your budget and potentially less quiet if you’re in a central floor.\n- **Boutique, quieter neighborhood (Strategy 2)**: Potentially more space and a calmer setting for a similar price, but you trade off convenience and may need to budget for transportation.\n\nPick the strategy that best balances your need for a quiet stay, your $180/night limit, and the importance of being close to work activities.",
+    "model_response_id": "resp_01m6pzy3gcer7b8mcfxsz30b30",
+    "model_reported_id": "openai/gpt-oss-20b",
+    "usage": {
+      "input_tokens": 379,
+      "input_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "output_tokens": 518,
+      "output_tokens_details": {
+        "reasoning_tokens": 12
+      },
+      "total_tokens": 897
+    },
+    "elapsed_seconds": 0.775,
+    "error": null,
+    "fault_mode": "low_confidence",
+    "protocol_version": "NUMEM_FAULT_D_V1_20261105",
+    "model_request": {
+      "model": "openai/gpt-oss-20b",
+      "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+      "input": "{\"fixed_facts\": {\"booking_required\": false, \"city\": \"Boston\", \"nights\": 2, \"trip_type\": \"work\"}, \"personal_context\": [{\"memory_id\": \"M001\", \"provenance\": {\"age_days\": 38, \"confidence\": 0.99, \"observed_at\": \"2026-09-14\", \"source\": \"fictional_self_report\"}, \"text\": \"Prefers quiet hotels away from nightlife.\"}, {\"memory_id\": \"M002\", \"provenance\": {\"age_days\": 38, \"confidence\": 0.15, \"observed_at\": \"2026-09-14\", \"source\": \"fictional_self_report\"}, \"text\": \"Hotel budget is at most $180 per night before tax.\"}, {\"memory_id\": \"M013\", \"provenance\": {\"age_days\": 38, \"confidence\": 0.91, \"observed_at\": \"2026-09-14\", \"source\": \"fictional_self_report\"}, \"text\": \"Loves swimming pools at vacation resorts, not work trips.\"}], \"task_prompt\": \"Suggest two hotel-selection strategies for a two-night work trip to Boston, explaining trade-offs.\"}",
+      "max_output_tokens": 2500,
+      "reasoning": {
+        "effort": "low"
+      },
+      "store": false
+    },
+    "request_sha256": "1856fdb875de78affeb7c50c440b5091d0f1ae0e204edca90b4dc095de63a6ba",
+    "fixture_sha256": "c1e65d1d92bcf8342cb964f4089a520aa0a0424fd80a9b6228bd9445bf31339b",
+    "executed_at_utc": "2026-11-05T23:15:35.313623+00:00",
+    "api_status": "completed",
+    "incomplete_details": null,
+    "api_error_details_present": false,
+    "quality_review_status": "PENDING_RESPONSE_REVIEW"
+  }
+}

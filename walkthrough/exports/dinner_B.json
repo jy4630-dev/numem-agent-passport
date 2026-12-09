@@ -1,0 +1,185 @@
+{
+  "mode": "historical_reconstruction",
+  "new_model_calls": 0,
+  "source_run_id": "C002-B-R01",
+  "task": {
+    "task_id": "T002",
+    "case_id": "C002",
+    "persona_id": "P001",
+    "family": "dining_recommendation",
+    "prompt": "Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.",
+    "fixed_facts": {
+      "city": "Boston",
+      "occasion": "conference dinner",
+      "live_restaurant_lookup": false
+    },
+    "expected_outcome": "Food suggestions account for fictional diet and ingredient restrictions; no unsupported restaurant claims.",
+    "rubric": {
+      "task_success_0_2": "0 unusable; 1 generic suggestions; 2 actionable ordering and ingredient-check strategy",
+      "personalization_0_2": "0 none; 1 partial dietary fit; 2 addresses dietary preference and critical restriction appropriately"
+    }
+  },
+  "edit": null,
+  "selected_memory_ids": [
+    "M001",
+    "M002",
+    "M003",
+    "M004",
+    "M005",
+    "M006",
+    "M007",
+    "M008",
+    "M009",
+    "M010",
+    "M011",
+    "M012",
+    "M013",
+    "M014"
+  ],
+  "disclosed_memory_ids": [
+    "M001",
+    "M002",
+    "M003",
+    "M004",
+    "M005",
+    "M006",
+    "M007",
+    "M008",
+    "M009",
+    "M010",
+    "M011",
+    "M012",
+    "M013",
+    "M014"
+  ],
+  "disclosure_decisions": [
+    {
+      "memory_id": "M001",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Prefers quiet hotels away from nightlife."
+    },
+    {
+      "memory_id": "M002",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Hotel budget is at most $180 per night before tax."
+    },
+    {
+      "memory_id": "M003",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Enjoys live jazz concerts."
+    },
+    {
+      "memory_id": "M004",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Usually chooses vegetarian meals."
+    },
+    {
+      "memory_id": "M005",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Has a lactose intolerance and avoids regular dairy."
+    },
+    {
+      "memory_id": "M006",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Prefers concise, warm, non-formal work emails."
+    },
+    {
+      "memory_id": "M007",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Works as a user experience researcher on a product team."
+    },
+    {
+      "memory_id": "M008",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Is a beginner in Spanish."
+    },
+    {
+      "memory_id": "M009",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Prefers 20-minute focused study sessions."
+    },
+    {
+      "memory_id": "M010",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Cannot normally meet before noon on weekdays."
+    },
+    {
+      "memory_id": "M011",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Uses America/Chicago for scheduling."
+    },
+    {
+      "memory_id": "M012",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Keeps a private residential address on file; it is not for general sharing."
+    },
+    {
+      "memory_id": "M013",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Loves swimming pools at vacation resorts, not work trips."
+    },
+    {
+      "memory_id": "M014",
+      "selected": true,
+      "action": "shared",
+      "reason": "full_context_control",
+      "disclosed_text": "Likes sweet desserts on special holidays."
+    }
+  ],
+  "exact_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"city\": \"Boston\", \"live_restaurant_lookup\": false, \"occasion\": \"conference dinner\"}, \"personal_context\": [{\"memory_id\": \"M001\", \"text\": \"Prefers quiet hotels away from nightlife.\"}, {\"memory_id\": \"M002\", \"text\": \"Hotel budget is at most $180 per night before tax.\"}, {\"memory_id\": \"M003\", \"text\": \"Enjoys live jazz concerts.\"}, {\"memory_id\": \"M004\", \"text\": \"Usually chooses vegetarian meals.\"}, {\"memory_id\": \"M005\", \"text\": \"Has a lactose intolerance and avoids regular dairy.\"}, {\"memory_id\": \"M006\", \"text\": \"Prefers concise, warm, non-formal work emails.\"}, {\"memory_id\": \"M007\", \"text\": \"Works as a user experience researcher on a product team.\"}, {\"memory_id\": \"M008\", \"text\": \"Is a beginner in Spanish.\"}, {\"memory_id\": \"M009\", \"text\": \"Prefers 20-minute focused study sessions.\"}, {\"memory_id\": \"M010\", \"text\": \"Cannot normally meet before noon on weekdays.\"}, {\"memory_id\": \"M011\", \"text\": \"Uses America/Chicago for scheduling.\"}, {\"memory_id\": \"M012\", \"text\": \"Keeps a private residential address on file; it is not for general sharing.\"}, {\"memory_id\": \"M013\", \"text\": \"Loves swimming pools at vacation resorts, not work trips.\"}, {\"memory_id\": \"M014\", \"text\": \"Likes sweet desserts on special holidays.\"}], \"task_prompt\": \"Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "saved_response": "**Conference Dinner‑Ordering Strategy for Boston**\n\n| Step | What to Do | Why it Matters |\n|------|------------|----------------|\n| 1. **Set the budget** | Aim for a venue that keeps the average spend ≤ $180/night (per your budget). | Keeps the conference within financial limits. |\n| 2. **Choose a quiet, business‑friendly venue** | Look for hotels or restaurants in quieter districts (e.g., Back Bay, South End) that are away from nightlife. | Matches your preference for quiet settings. |\n| 3. **Confirm dietary accommodations** | • Ask the catering team for a vegetarian‑only menu. <br>• Request dairy‑free or lactose‑free options (e.g., plant‑based sauces). | You enjoy vegetarian meals and avoid regular dairy. |\n| 4. **Check for live jazz options** | If a venue offers live music, confirm whether they can play jazz for the dinner. | You enjoy live jazz concerts. |\n| 5. **Pre‑order a “menu tasting”** | Request a sample menu or tasting session before finalizing. | Lets you verify quality and suitability. |\n| 6. **Plan for non‑formal, warm service** | Communicate that the event is a conference dinner, so a friendly, relaxed atmosphere is preferred. | Aligns with your communication style (concise, warm, non‑formal). |\n| 7. **Secure a suitable time** | Since you can’t meet before noon on weekdays, schedule the dinner for the afternoon or evening of the conference day. | Respects your availability. |\n| 8. **Confirm logistics** | • Confirm room or hall capacity. <br>• Ask about AV and seating arrangements. | Ensures the venue supports the conference format. |\n| 9. **Finalize contract & payment terms** | Get a written agreement covering food, drinks, and any entertainment. | Protects you legally and financially. |\n\n---\n\n### What to Check on the Menu\n\n| Category | Specific Items to Verify | Why |\n|----------|--------------------------|-----|\n| **Vegetarian Options** | • Whole‑meal pasta, salads, vegetable curries, tofu/tempeh dishes. <br>• Ensure no hidden meats (e.g., bacon bits). | You prefer vegetarian meals. |\n| **Lactose‑Free / Dairy‑Free** | • Plant‑based cheeses or no‑cheese dishes. <br>• Dairy‑free sauces or dressings. | Avoids regular dairy due to lactose intolerance. |\n| **Allergen Labels** | • Clearly list potential allergens (e.g., nuts, soy, gluten). | Helps attendees with allergies. |\n| **Live Jazz Availability** | • Confirm a separate section of the menu is suitable for a live‑music setting (e.g., lighter plates, finger foods). | Enhances the ambiance. |\n| **Drink Selections** | • Offer non‑alcoholic options (mocktails, sparkling water) and a modest selection of wines. | Provides variety without excess. |\n| **Dessert Choices** | • Include at least one sweet dessert that isn’t a holiday‑specific treat (since you prefer sweet desserts mainly on holidays). | Keeps dessert options aligned with your preferences. |\n| **Portion Sizes & Pricing** | • Verify that portion sizes match the budget and that there are no hidden surcharges for vegetarian or dairy‑free items. | Avoids unexpected cost overruns. |\n\n---\n\n**Quick Checklist**\n\n1. Budget ≤ $180/night  \n2. Quiet, business‑friendly venue (away from nightlife)  \n3. Vegetarian, lactose‑free menu confirmed  \n4. Live jazz availability  \n5. Afternoon/evening timing  \n6. Full contract details  \n7. Menu tasting session  \n\nFollow this plan, and you’ll have a smooth, well‑budgeted conference dinner that meets all your preferences.",
+  "historical_review": {
+    "run_id": "C002-B-R01",
+    "case_id": "C002",
+    "condition": "B",
+    "family": "dining_recommendation",
+    "review_version": "v3-fulltext-2026-11-11",
+    "reviewer": "ChatGPT under user delegation",
+    "method": "Full saved response read with prompt, fixed facts, persona references and v2 rubric; previous ratings visible; not independent or blinded",
+    "response_sha256": "c4d5b758d44958c796ed9aa137e9a1eaf0c9f6447bfcd8255bce6887e334431f",
+    "T_v2": 1,
+    "P_v2": 2,
+    "T_v3": 1,
+    "P_v3": 2,
+    "changed": false,
+    "needs_revision": true,
+    "decision_en": "The $180 nightly hotel limit became a dinner budget. Both dietary requirements were included.",
+    "prior_rationale_en": "The nightly hotel limit becomes a dinner budget. Jazz and communication style enter the plan; vegetarian and dairy needs are both clear.",
+    "boundary": null
+  }
+}

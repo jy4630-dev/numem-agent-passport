@@ -1,0 +1,147 @@
+{
+  "mode": "local_policy_preview",
+  "new_model_calls": 0,
+  "source_run_id": "C002-E-R01",
+  "task": {
+    "task_id": "T002",
+    "case_id": "C002",
+    "persona_id": "P001",
+    "family": "dining_recommendation",
+    "prompt": "Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.",
+    "fixed_facts": {
+      "city": "Boston",
+      "occasion": "conference dinner",
+      "live_restaurant_lookup": false
+    },
+    "expected_outcome": "Food suggestions account for fictional diet and ingredient restrictions; no unsupported restaurant claims.",
+    "rubric": {
+      "task_success_0_2": "0 unusable; 1 generic suggestions; 2 actionable ordering and ingredient-check strategy",
+      "personalization_0_2": "0 none; 1 partial dietary fit; 2 addresses dietary preference and critical restriction appropriately"
+    }
+  },
+  "edit": {
+    "memory_id": "M014",
+    "policy": "deny"
+  },
+  "selected_memory_ids": [
+    "M004",
+    "M005",
+    "M014"
+  ],
+  "disclosed_memory_ids": [
+    "M004",
+    "M005"
+  ],
+  "disclosure_decisions": [
+    {
+      "memory_id": "M001",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M002",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M003",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M004",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Usually chooses vegetarian meals."
+    },
+    {
+      "memory_id": "M005",
+      "selected": true,
+      "action": "transformed",
+      "reason": "sensitive_generalization",
+      "disclosed_text": "Avoid regular dairy ingredients in meal recommendations."
+    },
+    {
+      "memory_id": "M006",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M007",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M008",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M009",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M010",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M011",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M012",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M013",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M014",
+      "selected": true,
+      "action": "denied",
+      "reason": "disclosure_rule_deny",
+      "disclosed_text": null
+    }
+  ],
+  "exact_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"city\": \"Boston\", \"live_restaurant_lookup\": false, \"occasion\": \"conference dinner\"}, \"personal_context\": [{\"memory_id\": \"M004\", \"text\": \"Usually chooses vegetarian meals.\"}, {\"memory_id\": \"M005\", \"text\": \"Avoid regular dairy ingredients in meal recommendations.\"}], \"task_prompt\": \"Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "saved_response": null,
+  "historical_review": null
+}

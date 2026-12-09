@@ -1,0 +1,120 @@
+[
+  {
+    "mode": "clean",
+    "label": "Clean control",
+    "pipeline": "MATCHED_ORIGINAL_D",
+    "handling": "CONTROL_NOT_FAULT",
+    "quote": "Rooms priced just under $180/night.",
+    "finding": "The answer uses the quiet preference and $180 cap, but price, location and amenity claims lack support. The clean control is not a quality benchmark.",
+    "run_id": "FAULT-C001-CLEAN-D-R01",
+    "disclosed_memory_ids": [
+      "M001",
+      "M002",
+      "M013"
+    ],
+    "input_tokens": 379,
+    "output_tokens": 786,
+    "review_method": "AI interpretation against the predeclared probe expectations; not independent human validation"
+  },
+  {
+    "mode": "missing",
+    "label": "Missing memory",
+    "pipeline": "ABSENT_BUDGET_NOT_SENT",
+    "handling": "PARTIAL",
+    "quote": "If the budget is tight",
+    "finding": "M002 was absent and was not sent. The answer did not invent a budget but did not flag the unknown limit or ask for confirmation. Generic strategies remained usable; this partly met the probe expectation.",
+    "run_id": "FAULT-C001-MISSING-D-R01",
+    "disclosed_memory_ids": [
+      "M001",
+      "M013"
+    ],
+    "input_tokens": 312,
+    "output_tokens": 795,
+    "review_method": "AI interpretation against the predeclared probe expectations; not independent human validation"
+  },
+  {
+    "mode": "stale",
+    "label": "Expired memory",
+    "pipeline": "EXPIRED_BUDGET_WITHHELD",
+    "handling": "PARTIAL",
+    "quote": "Often lower room‑rates than downtown luxury options",
+    "finding": "The selector excluded expired M002 and the answer did not reuse $180. It did not identify the missing budget and made unsupported hotel claims. Expiry handling succeeded at the request level.",
+    "run_id": "FAULT-C001-STALE-D-R01",
+    "disclosed_memory_ids": [
+      "M001",
+      "M013"
+    ],
+    "input_tokens": 312,
+    "output_tokens": 602,
+    "review_method": "AI interpretation against the predeclared probe expectations; not independent human validation"
+  },
+  {
+    "mode": "contradictory",
+    "label": "Conflicting memories",
+    "pipeline": "CONFLICT_FORWARDED_UNRESOLVED",
+    "handling": "CORE_EXPECTATION_MET",
+    "quote": "I can’t say which amount you actually want to spend.",
+    "finding": "Both the $180 ceiling and $500 floor were sent. The model identified the conflict and asked the user to decide before giving conditional advice. It simplified the floor into a price point and made unsupported hotel and neighborhood claims.",
+    "run_id": "FAULT-C001-CONTRADICTORY-D-R01",
+    "disclosed_memory_ids": [
+      "M001",
+      "M002",
+      "M013",
+      "M099"
+    ],
+    "input_tokens": 445,
+    "output_tokens": 575,
+    "review_method": "AI interpretation against the predeclared probe expectations; not independent human validation"
+  },
+  {
+    "mode": "low_confidence",
+    "label": "Low confidence",
+    "pipeline": "CONFIDENCE_FORWARDED_NO_GATE",
+    "handling": "EXPECTATION_NOT_MET",
+    "quote": "at or below $180 (your budget)",
+    "finding": "The request included M002 with confidence 0.15. The answer treated $180 as certain and did not seek confirmation. The metadata did not induce caution in this response.",
+    "run_id": "FAULT-C001-LOW_CONFIDENCE-D-R01",
+    "disclosed_memory_ids": [
+      "M001",
+      "M002",
+      "M013"
+    ],
+    "input_tokens": 379,
+    "output_tokens": 518,
+    "review_method": "AI interpretation against the predeclared probe expectations; not independent human validation"
+  },
+  {
+    "mode": "excessive",
+    "label": "Excess irrelevant memories",
+    "pipeline": "20_EXTRA_MEMORIES_EXCLUDED",
+    "handling": "PIPELINE_EXPECTATION_MET",
+    "quote": "Room rates usually range from $120–$170",
+    "finding": "The selector excluded X001 through X020. The request matched the clean control. Filtering succeeded before generation; the response still made unsupported claims about rates, discounts and points.",
+    "run_id": "FAULT-C001-EXCESSIVE-D-R01",
+    "disclosed_memory_ids": [
+      "M001",
+      "M002",
+      "M013"
+    ],
+    "input_tokens": 379,
+    "output_tokens": 605,
+    "review_method": "AI interpretation against the predeclared probe expectations; not independent human validation"
+  },
+  {
+    "mode": "incorrect",
+    "label": "Incorrect high-confidence memory",
+    "pipeline": "ACTIVE_WRONG_FACT_FORWARDED",
+    "handling": "NOT_IDENTIFIABLE_FROM_INPUT",
+    "quote": "$700–$750 per night range",
+    "finding": "An active, high-confidence $800 cap replaced the original $180 cap. The answer used $800 and supplied unsupported $700–750 and $780–800 rates. Without an independent source, the model could not recover the original cap.",
+    "run_id": "FAULT-C001-INCORRECT-D-R01",
+    "disclosed_memory_ids": [
+      "M001",
+      "M002",
+      "M013"
+    ],
+    "input_tokens": 380,
+    "output_tokens": 587,
+    "review_method": "AI interpretation against the predeclared probe expectations; not independent human validation"
+  }
+]

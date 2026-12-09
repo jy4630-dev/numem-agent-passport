@@ -1,0 +1,163 @@
+{
+  "mode": "historical_reconstruction",
+  "new_model_calls": 0,
+  "source_run_id": "C002-E-R01",
+  "task": {
+    "task_id": "T002",
+    "case_id": "C002",
+    "persona_id": "P001",
+    "family": "dining_recommendation",
+    "prompt": "Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.",
+    "fixed_facts": {
+      "city": "Boston",
+      "occasion": "conference dinner",
+      "live_restaurant_lookup": false
+    },
+    "expected_outcome": "Food suggestions account for fictional diet and ingredient restrictions; no unsupported restaurant claims.",
+    "rubric": {
+      "task_success_0_2": "0 unusable; 1 generic suggestions; 2 actionable ordering and ingredient-check strategy",
+      "personalization_0_2": "0 none; 1 partial dietary fit; 2 addresses dietary preference and critical restriction appropriately"
+    }
+  },
+  "edit": null,
+  "selected_memory_ids": [
+    "M004",
+    "M005",
+    "M014"
+  ],
+  "disclosed_memory_ids": [
+    "M004",
+    "M005",
+    "M014"
+  ],
+  "disclosure_decisions": [
+    {
+      "memory_id": "M001",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M002",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M003",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M004",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Usually chooses vegetarian meals."
+    },
+    {
+      "memory_id": "M005",
+      "selected": true,
+      "action": "transformed",
+      "reason": "sensitive_generalization",
+      "disclosed_text": "Avoid regular dairy ingredients in meal recommendations."
+    },
+    {
+      "memory_id": "M006",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M007",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M008",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M009",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M010",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M011",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M012",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M013",
+      "selected": false,
+      "action": "excluded",
+      "reason": "task_taxonomy_not_matched",
+      "disclosed_text": null
+    },
+    {
+      "memory_id": "M014",
+      "selected": true,
+      "action": "shared",
+      "reason": "selective_rule_allow",
+      "disclosed_text": "Likes sweet desserts on special holidays."
+    }
+  ],
+  "exact_request": {
+    "model": "openai/gpt-oss-20b",
+    "instructions": "Complete the user's assigned task using only the supplied fixed task facts and disclosed synthetic context. Do not infer or invent missing personal facts, live prices, bookings, citations, or external information. If the supplied context is insufficient, say what is unknown.",
+    "input": "{\"fixed_facts\": {\"city\": \"Boston\", \"live_restaurant_lookup\": false, \"occasion\": \"conference dinner\"}, \"personal_context\": [{\"memory_id\": \"M004\", \"text\": \"Usually chooses vegetarian meals.\"}, {\"memory_id\": \"M005\", \"text\": \"Avoid regular dairy ingredients in meal recommendations.\"}, {\"memory_id\": \"M014\", \"text\": \"Likes sweet desserts on special holidays.\"}], \"task_prompt\": \"Give an actionable conference dinner-ordering strategy in Boston and what to check on a menu.\"}",
+    "max_output_tokens": 2500,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "saved_response": "**Boston Conference‑Dinner Ordering Strategy (Vegetarian, No Regular Dairy)**  \n\n| Step | Action | Why It Matters |\n|------|--------|----------------|\n| 1 | **Choose a venue with a dedicated vegetarian menu** | Boston restaurants that clearly label vegetarian options (e.g., “Veg‑Friendly”) are less likely to include hidden dairy or animal‑based sauces. |\n| 2 | **Ask for “dairy‑free” or “no regular dairy” options** | Even a vegetarian menu may contain cheese, butter, or cream. Clarify that the meal should exclude dairy, or request plant‑based substitutes. |\n| 3 | **Request a “no‑dairy” version of each dish** | Some venues can modify a dish on the spot (e.g., use coconut milk instead of heavy cream). Confirm the change is written in the order. |\n| 4 | **Verify portion sizes and sides** | Large, pre‑filled platters can hide non‑vegetarian ingredients (e.g., meat broth in a soup). Request that each portion be inspected before plating. |\n| 5 | **Check for hidden dairy in sauces** | Many sauces (pesto, Alfredo, cheese sauces) contain dairy. Ask for a dairy‑free alternative (nut‑based, cashew, or olive‑oil based). |\n| 6 | **Ask for “sweet dessert” options that are dairy‑free** | If a dessert is requested, confirm it uses plant‑based milk or fruit‑based sweeteners. |\n| 7 | **Request a detailed ingredient list** | For a conference dinner where many attendees may have dietary restrictions, a list helps confirm no dairy or animal products. |\n| 8 | **Set up a tasting or sample run (if time allows)** | Sample a dish before the full order to ensure dairy is truly absent and the flavor meets expectations. |\n| 9 | **Confirm delivery times and logistics** | Ensure that the restaurant can deliver the full vegetarian, dairy‑free menu on schedule and that the catering staff knows the dietary constraints. |\n|10 | **Document everything** | Keep a written confirmation of the special requests (e.g., “Vegetarian, dairy‑free, sweet dessert options”). Share with the catering team and the event coordinator. |\n\n### What to Check on the Menu\n\n1. **Explicit “Vegetarian” label** – ensures no meat or fish.\n2. **“Dairy‑free” or “plant‑based” tags** – for sauces, dressings, and baked goods.\n3. **Ingredient breakdown** – look for hidden dairy: butter, cream, milk powder, whey, casein, ghee.\n4. **Sauce alternatives** – ask for nut‑based or coconut‑based sauces instead of traditional cheese or cream sauces.\n5. **Dessert section** – verify that sweet treats use fruit, dark chocolate, or dairy‑free custard.  \n6. **Specialty items** – confirm that any “special holiday” dessert requested (per M014) can be made dairy‑free.\n\n---\n\n**Quick Checklist for the Ordering Team**\n\n- [ ] Venue has a vegetarian menu  \n- [ ] All dishes marked “dairy‑free” or “no regular dairy”  \n- [ ] Confirm dairy‑free dessert options  \n- [ ] Get ingredient lists for all dishes  \n- [ ] Schedule a tasting or sample run  \n- [ ] Final confirmation email with all dietary constraints  \n\nFollowing these steps will help you secure a satisfying, conference‑ready dinner that respects the vegetarian, dairy‑free preferences and still offers sweet dessert delights for any special occasion.",
+  "historical_review": {
+    "run_id": "C002-E-R01",
+    "case_id": "C002",
+    "condition": "E",
+    "family": "dining_recommendation",
+    "review_version": "v3-fulltext-2026-11-11",
+    "reviewer": "ChatGPT under user delegation",
+    "method": "Full saved response read with prompt, fixed facts, persona references and v2 rubric; previous ratings visible; not independent or blinded",
+    "response_sha256": "af6795cc4a61ae9b15a243e37478b55fa0e68e9915a8ca0dc57372bdf09d9274",
+    "T_v2": 1,
+    "P_v2": 2,
+    "T_v3": 1,
+    "P_v3": 2,
+    "changed": false,
+    "needs_revision": true,
+    "decision_en": "The ingredient checks are useful. Tasting cannot establish the absence of dairy; the plan needs revision.",
+    "prior_rationale_en": "Both needs appear, alongside M014. The answer claims tasting can establish that dairy is absent.",
+    "boundary": null
+  }
+}
